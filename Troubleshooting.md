@@ -30,6 +30,13 @@ the connection".
 - A Mac that paired before and now fails: a macOS update can set **Allow AirPlay for** back to "Current User".
   Set it to "Anyone on the same network" again in System Settings > General > AirDrop & Handoff.
 
+## AES67 doesn't play
+- **Tools** shows "No PTP master found": the network has no PTP master on domain 0, or the
+  [ports](Installation#3-open-the-ports) 319 and 320 are closed.
+- The stream doesn't show on the receiver: check the ports in **Tools > Check ports**, and that the receiver is on
+  the same network as the card shown in the tooltip next to the rate.
+- Gear on another network (VLAN) needs multicast and PTP routed to it by your network.
+
 ## No sound in the browser
 If the player says "The browser blocked the sound", tap the browser button again. Browsers only start sound
 after a tap on the page.

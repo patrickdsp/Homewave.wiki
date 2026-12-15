@@ -12,6 +12,7 @@ Each user's settings are in `~/Homewave`:
 | `speakers.json` | the speakers, in the order of the speaker buttons |
 | `token` | the Plex sign-in. Keep this file private |
 | `airplay2.conf` | AirPlay 2 settings, including saved speaker passwords. Keep it private |
+| `aes67.conf` | the AES67 stream, written by Homewave while AES67 is on |
 | `tls/` | the web player's certificate, for `https` |
 | `README.md` | the guide, copied here by setup and updates |
 
@@ -31,3 +32,4 @@ systemctl --user restart homewave-gui
 | `/usr/lib/systemd/user/homewave-*` | the radio's services |
 | `/etc/pipewire/` | audio settings |
 | `/etc/wireplumber/` | audio and Bluetooth settings |
+| `/etc/linuxptp/homewave-ptp4l.conf` | the AES67 clock (PTP), follower only |

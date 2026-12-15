@@ -3,6 +3,7 @@
 **Getting started**
 - [Installation](Installation)
 - [Speakers](Speakers)
+- [AES67](AES67)
 - [Web Player](Web-Player)
 
 **Using Homewave**

@@ -52,7 +52,7 @@ Setup asks about:
 Press Enter to accept the suggested answer in brackets. At the end, setup starts the radio and shows the web
 player's address.
 
-To run one part of setup again: `homewave-setup libraries`, `stations`, `speakers` or `network`.
+To run one part of setup again: `homewave-setup libraries`, `stations`, `speakers`, `network` or `ports`.
 
 ## 3. Open the ports
 Incoming ports on the server:
@@ -60,17 +60,21 @@ Incoming ports on the server:
 | port | used for |
 |---|---|
 | 7682/tcp | the web player (can be changed in setup) |
-| 5353/udp | finding AirPlay speakers (mDNS) |
+| 5353/udp | finding AirPlay speakers, AES67 (RAVENNA) streams and Home Assistant (mDNS) |
 | 6001-6002/udp | AirPlay control and timing, sent back by the speaker |
-| 319-320/udp | AirPlay 2 clock (PTP), in the packages with AirPlay 2 |
+| 319-320/udp | AirPlay 2 or AES67 clock (PTP) |
 | 6011-6012/udp | AirPlay 2 control and timing, for speakers that use NTP timing (a Mac) |
+| 9875/udp | AES67: other streams' announcements (SAP), for the Auto rate |
 
-Bluetooth needs no network ports. If UFW is enabled, setup prints the commands for your network. They look like
-this, with `<local-network>` replaced by your own:
+The AES67 stream itself only goes out (multicast, UDP 5004), so it needs no open port.
+
+Bluetooth needs no network ports. If UFW is enabled, setup offers to open them for your local network;
+`homewave-setup ports` does it again at any time, and **Tools > Check ports** shows which are open. By hand, with
+`<local-network>` replaced by your own:
 
 ```bash
 sudo ufw allow from <local-network> to any port 7682 proto tcp
-sudo ufw allow from <local-network> to any port 5353,6001:6002,319,320,6011,6012 proto udp
+sudo ufw allow from <local-network> to any port 5353,6001:6002,319,320,9875,6011,6012 proto udp
 ```
 
 ## Updating

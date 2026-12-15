@@ -16,7 +16,8 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Installation](Installation): install, set up, update and uninstall
 - [Web Player](Web-Player): every button and section of the player
 - [Stations and Playlists](Stations-and-Playlists): stations, decades, Plex playlists, libraries and resume
-- [Speakers](Speakers): Bluetooth and AirPlay 2 speakers
+- [Speakers](Speakers): Bluetooth and AirPlay 2 speakers, and the server's line out
+- [AES67](AES67): a stream for AES67 and RAVENNA gear
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen): listening on a phone, lock screen controls
 - [Schedule and Night Mode](Schedule-and-Night-Mode): stations at set times, bass cut at night
 - [Terminal Player](Terminal-Player): the `homewave` command

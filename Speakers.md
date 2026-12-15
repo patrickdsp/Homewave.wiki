@@ -1,7 +1,7 @@
 # Speakers
 
 Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time, and only to the speakers you add. Manage them in
-**System details > Speakers**.
+**System details > Speakers**. For AES67, see [AES67](AES67).
 
 ## The speaker list
 Each speaker you added has:
@@ -61,6 +61,10 @@ AirPlay 2 speakers in a group play in sync, as one speaker.
 
 A speaker in a group has no button of its own: the group's button plays them all. A group gets a button once it
 has a speaker, and an empty group is kept until you remove it with **×**. Bluetooth speakers can't be grouped.
+
+## Line out
+The server's own audio outputs (line out, headphones, HDMI with a screen connected, a USB interface) show under
+**Audio outputs on this server**. Tap **Add**. They need no connecting and play each song at its own rate.
 
 ## Playing in a browser
 The browser button at the bottom of the player plays the radio in the browser you are using, as the speaker.
