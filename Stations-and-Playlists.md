@@ -6,10 +6,16 @@ Setup builds stations from the genres and styles in your libraries. Tap a statio
 ### Making or editing a station
 Tap **+ New station**, or the pencil on a station:
 - **Name:** the station's name.
-- **Includes and Excludes:** the genres and styles it plays, and the ones it leaves out. Search under
-  **Add a genre or style**, choose **Include** or **Exclude**, and tap one to add it. Tap one in the list to
-  take it out.
-- **Years:** optional. Limits the station to a year range.
+- **Includes and Excludes:** the genres, styles and moods it plays, and the ones it leaves out. Search under
+  **Add a genre, style or mood**, choose **Include** or **Exclude**, and tap one to add it. Tap one in the list
+  to take it out. A mood counts when the track, its album or its artist has it.
+- **Years:** optional rules, like Plex's smart playlists: **Year** is, is not, is greater than, is less than,
+  or is between two years. **+ Add a year rule** adds one.
+- **Rating:** optional rules: **Track rating** is, is not, is greater than or is less than a number of stars.
+  Tap a star to set it, and the same star again for half a star less. Unrated tracks match no rating rule.
+
+A station matches all its year and rating rules, so two rules make a range, for example greater than 2 stars
+and less than 5.
 - **Libraries:** All, or only the libraries you pick.
 - **Play:** **Shuffle**, or **In order**: album by album, track by track.
 - **Resume:** **On** carries on where you left off in every album you started.
@@ -20,8 +26,8 @@ Tap **+ New station**, or the pencil on a station:
 Your changes stay when stations are updated from Plex.
 
 ### Decades
-**+ New decade** makes a station from a year range, for example 1970 to 1979. A year range also works together
-with genres, to limit a genre station to those years.
+**+ New decade** makes a station from a year rule, for example **Year is between 1970 and 1979**. Year rules
+also work together with genres, styles and moods, to limit a station to those years.
 
 ## Plex playlists and Favourites
 In **System details > Plex playlists**:
@@ -47,5 +53,9 @@ Stations are kept in `~/Homewave/stations.json`. Each station is a list of entri
 | `style:Name` | include a style |
 | `-Name` | exclude a genre |
 | `-style:Name` | exclude a style |
-| `years:1970-1979` | include tracks from a decade or year range |
+| `mood:Name` | include a mood (of the track, its album or its artist) |
+| `-mood:Name` | exclude a mood |
+| `years:1970-1979` | year is between 1970 and 1979 |
+| `year:=1975`, `year:!=1975`, `year:>1975`, `year:<1975` | year is, is not, is greater than, is less than |
+| `rating:=4`, `rating:!=4`, `rating:>2`, `rating:<5` | rating is, is not, is greater than, is less than, in stars |
 | `playlist:<Plex playlist id>` | use a Plex playlist |

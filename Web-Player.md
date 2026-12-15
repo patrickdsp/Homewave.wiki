@@ -32,6 +32,8 @@ search, and the stations.
 - **Volume:** minus and plus.
 - **Stars:** your rating, 0 to 5 with half stars, saved in Plex. The critic rating shows next to it when Plex
   has one.
+- **Plays:** a song that has played to 5% counts in Plex: its play count and last played are updated. Plex's
+  play history and Plexamp's Recently Played don't show these plays.
 - **Heart:** 5 stars in one tap. Tap it again to put back the rating the song had before.
 
 ## More like this
