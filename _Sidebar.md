@@ -10,6 +10,7 @@
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen)
 - [Schedule and Night Mode](Schedule-and-Night-Mode)
 - [Terminal Player](Terminal-Player)
+- [Home Assistant](Home-Assistant)
 
 **Reference**
 - [Commands](Commands)

@@ -68,6 +68,8 @@ Tap **System details** to show or hide it. At the top it shows the speaker in us
     default).
   - **Forget resume spots after:** on or off, and how many days a saved spot in an album is kept (60 by
     default). When off, spots are kept until the album ends.
+  - **Home Assistant:** on or off: Homewave announces itself on the network so Home Assistant finds it. The
+    address and port to enter by hand show next to it. See [Home Assistant](Home-Assistant).
   - Off and On save at once; a number saves when you press Enter or leave the box.
 - The version at the bottom links to the website.
 

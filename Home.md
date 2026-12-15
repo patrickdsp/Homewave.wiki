@@ -20,6 +20,7 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen): listening on a phone, lock screen controls
 - [Schedule and Night Mode](Schedule-and-Night-Mode): stations at set times, bass cut at night
 - [Terminal Player](Terminal-Player): the `homewave` command
+- [Home Assistant](Home-Assistant): Homewave in Home Assistant and Apple Home
 - [Commands](Commands): every command
 - [Files and Settings](Files-and-Settings): where everything is kept
 - [Troubleshooting](Troubleshooting): when something does not work
