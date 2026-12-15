@@ -17,7 +17,7 @@ Each user's settings are in `~/Homewave`:
 
 The folder also holds generated track lists, years and playback positions.
 
-`config.json` is safe to edit by hand. To stop counting plays in Plex, add `"plex_plays": false`. Schedule and
+`config.json` is safe to edit by hand. Counting plays and forgetting resume spots are set in **Tools**. Schedule and
 night mode changes are picked up by themselves. Other changes need a restart of the web player:
 
 ```bash

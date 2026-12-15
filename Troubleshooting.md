@@ -27,6 +27,8 @@ the connection".
 - It must be on the same network, or mDNS must be forwarded by your router (VLANs).
 - The [ports](Installation#3-open-the-ports) must be open on the server.
 - If it asks for a password or PIN, enter it and tap **Pair**. On a Mac, it's the AirPlay Receiver password.
+- A Mac that paired before and now fails: a macOS update can set **Allow AirPlay for** back to "Current User".
+  Set it to "Anyone on the same network" again in System Settings > General > AirDrop & Handoff.
 
 ## No sound in the browser
 If the player says "The browser blocked the sound", tap the browser button again. Browsers only start sound

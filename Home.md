@@ -25,6 +25,6 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Troubleshooting](Troubleshooting): when something does not work
 
 ## Good to know
-- Homewave plays to one speaker at a time.
+- Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time.
 - The stream to a browser is lossless: never re-encoded to a lossy format.
 - Homewave never contacts outside services on its own.

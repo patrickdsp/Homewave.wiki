@@ -8,23 +8,30 @@ homewave
 ```
 
 ## Keys
+Every key is also listed at the bottom of the screen.
+
 | key | does |
 |---|---|
-| P | pause or play |
-| A / D | previous / next song (hold to rewind or fast forward) |
-| W / S | volume up / down |
+| Space or P | play or pause |
+| ← / → | previous / next song (hold to rewind or fast forward) |
+| ↑ / ↓ or + / - | volume up / down |
+| , / . | rating down / up, in half stars |
+| S | shuffle |
+| R | repeat |
 | F | favourite (5 stars, again to put the old rating back) |
-| + / - | rating up / down, in half stars |
-| Z | shuffle |
-| T | repeat |
-| M / N / O | similar songs / similar albums / same genre |
+| M | similar songs |
+| B | similar albums |
+| G | same genre |
 | L | lyrics |
-| H | night mode |
-| R | radio on or off |
+| N | night mode |
+| O | radio on or off |
 | C | next speaker |
-| E | system details |
+| I | system details |
 | a number | play that station |
 | mouse wheel, Page Up / Page Down | scroll |
 | X | exit |
+
+System details in the terminal also switches **Count as played** and **Forget resume spots** on or off. Their
+numbers are set on the web player.
 
 When the radio is off, the terminal player starts the scheduled (or last) station after 10 seconds.

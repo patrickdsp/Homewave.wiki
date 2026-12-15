@@ -1,11 +1,11 @@
 # Speakers
 
-Homewave plays to one speaker at a time, and only to the speakers you add. Manage them in
+Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time, and only to the speakers you add. Manage them in
 **System details > Speakers**.
 
 ## The speaker list
 Each speaker you added has:
-- **Arrows:** move it up or down. The speaker buttons in the player follow this order.
+- **Handle (⠿):** drag it to change the order, or into a group. The speaker buttons in the player follow this order.
 - **Dot:** lit when connected.
 - **Name:** tap it to rename the speaker.
 - **Pair:** shows on a Bluetooth speaker the server has no pairing with. Put the speaker in pairing mode and tap it.
@@ -48,9 +48,19 @@ In System Settings > General > AirDrop & Handoff:
 2. Set **Allow AirPlay for** to "Anyone on the same network" or "Everyone".
 3. Turn on **Require password**, and enter that password in Homewave.
 
+A macOS update can set **Allow AirPlay for** back to "Current User". Pairing then fails until it is changed back.
+
 ### Speakers on another network
 AirPlay speakers on another network (VLAN) need mDNS forwarded by your router, and the
 [ports](Installation#3-open-the-ports) open.
+
+## Groups
+AirPlay 2 speakers in a group play in sync, as one speaker.
+1. Tap **+ New group** and give it a name.
+2. Drag speakers onto the group by their handles. Drag one out to take it out of the group.
+
+A speaker in a group has no button of its own: the group's button plays them all. A group gets a button once it
+has a speaker, and an empty group is kept until you remove it with **×**. Bluetooth speakers can't be grouped.
 
 ## Playing in a browser
 The browser button at the bottom of the player plays the radio in the browser you are using, as the speaker.

@@ -33,7 +33,7 @@ search, and the stations.
 - **Stars:** your rating, 0 to 5 with half stars, saved in Plex. The critic rating shows next to it when Plex
   has one.
 - **Plays:** a song that has played to 5% counts in Plex: its play count and last played are updated. Plex's
-  play history and Plexamp's Recently Played don't show these plays.
+  play history and Plexamp's Recently Played don't show these plays. Change the % or turn it off in **Tools**.
 - **Heart:** 5 stars in one tap. Tap it again to put back the rating the song had before.
 
 ## More like this
@@ -46,8 +46,8 @@ search, and the stations.
 ## Where it plays
 The buttons at the bottom of the player:
 - **Browser button:** plays the radio in the browser you are using. Tap it again to send it back to the speaker.
-- **Speaker buttons:** one per speaker. Tap one to play there. Blue shows where it plays. The order is set with
-  the arrows in **System details > Speakers**.
+- **Speaker buttons:** one per speaker. Tap one to play there. Blue shows where it plays. The order is set by
+  dragging in **System details > Speakers**. A group of AirPlay 2 speakers has one button for all of them.
 - **Radio:** turns the radio on or off.
 
 ## System details
@@ -57,14 +57,18 @@ Tap **System details** to show or hide it. At the top it shows the speaker in us
 - **Night mode:** the times and the bass cut. See [Schedule and Night Mode](Schedule-and-Night-Mode).
 - **Plex playlists:** turn a Plex playlist into a station, and choose which one plays as Favourites.
   See [Stations and Playlists](Stations-and-Playlists).
-- **Speakers:** add, pair, rename, order, disconnect and remove speakers. See [Speakers](Speakers).
+- **Speakers:** add, pair, rename, order, group, disconnect and remove speakers. See [Speakers](Speakers).
 - **Tools:**
   - **Restart radio:** stops and starts the radio, keeping your place.
   - **Restart web page:** restarts the web player.
   - **Update stations:** reads genres and styles from Plex and updates the stations you haven't edited.
   - **Rebuild caches:** reads years, updates stations and rebuilds every station's track list. It also runs by
     itself every day at 05:00.
-  - **Forget resumed files after:** how many days a saved spot in an album is kept (60 by default).
+  - **Count as played after:** on or off, and how much of a song plays before it counts in Plex (5% by
+    default).
+  - **Forget resume spots after:** on or off, and how many days a saved spot in an album is kept (60 by
+    default). When off, spots are kept until the album ends.
+  - Off and On save at once; a number saves when you press Enter or leave the box.
 - The version at the bottom links to the website.
 
 ## Search

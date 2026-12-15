@@ -39,6 +39,7 @@ Each station picks its libraries, whether it shuffles or plays in order, and whe
 for audiobooks and DJ sets: one station per library, in order, with Resume on.
 
 Saved spots are forgotten when an album ends, or after the number of days set in **Tools** (60 by default).
+Turn that off in **Tools** to keep them until the album ends.
 
 ## The playlist
 In **Track details**, tap **Playlist** to see the songs coming up and jump to any of them. Tap the arrow next to
