@@ -5,7 +5,7 @@ Each user's settings are in `~/Homewave`:
 
 | file | contents |
 |---|---|
-| `config.json` | Plex, libraries, web player, schedule, night mode, playlists, crossfade, Guest DJ, station groups and their names, and colours |
+| `config.json` | Plex, libraries, web player, schedule, night mode, playlists, crossfade, Guest DJ, station groups and their names, line out rates and colours |
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
@@ -33,6 +33,7 @@ systemctl --user restart homewave-gui
 | location | contents |
 |---|---|
 | `/opt/homewave/` | the program |
+| `/opt/homewave/colours-default.css` | the web player's built-in colours, each one explained. Copied to `colours-user.css` when you pick **User** colours |
 | `/usr/lib/systemd/user/homewave-*` | the radio's services |
 | `/etc/pipewire/` | audio settings |
 | `/etc/wireplumber/` | audio and Bluetooth settings |
