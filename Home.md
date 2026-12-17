@@ -38,7 +38,7 @@ Homewave works with a free Plex account. Plex Pass adds Plex's sonic analysis, w
 | Guest DJs Contempo, Groupie and Twofer | |
 
 Without Plex Pass, **With similar artists** in the mix builder uses Plex's list of similar artists instead.
-Lyrics come from Plex, where they are a Plex Pass feature.
+Lyrics from Plex's online service need Plex Pass; lyric files (`.lrc`) next to your songs show without it.
 
 ## Good to know
 - Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time.

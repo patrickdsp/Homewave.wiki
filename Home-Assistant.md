@@ -6,7 +6,7 @@ one device:
   radio on/off, and your stations as its sources.
 - **Speaker:** the speaker or AirPlay 2 group it plays on.
 - **Night mode:** a switch.
-- **Buttons:** Favourite, Similar albums and Similar songs.
+- **Buttons:** Favourite, Similar albums and Similar songs. Similar songs needs Homewave 2.0.1 or newer.
 
 Use them in dashboards and automations, for example to start a station on a speaker in the morning.
 
