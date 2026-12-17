@@ -34,6 +34,7 @@ search and browsing, and the stations. Hover over anything to see what it does.
 - **Stars:** your rating, 0 to 5 with half stars, saved in Plex. The critic rating shows when Plex has one.
 - **Heart:** 5 stars in one tap. Tap it again to put back the rating the song had before.
 - **Similar albums:** a new radio from albums like this one.
+- **Similar artists:** a new radio of this artist and artists that sound like them, shuffled.
 - **Guest DJ:** picks songs to play between the station's songs, like Plexamp's DJs. Pick one from the list,
   or Off. The songs it adds are marked **DJ** in the playlist.
 
@@ -107,10 +108,10 @@ Only one of Genres, Styles, Moods and the libraries is open at a time.
 
 ## Stations
 The three groups are named **Playlists**, **Decades** and **Stations** to start with. Click a group's name to
-rename it.
+rename it. The arrow next to the first group's name folds all the stations away (kept on each device).
 
 Tap a station to play it. Tap its pencil to edit it: its name, what it includes, its libraries, order and
-resume, and **Pin to the top**, which moves it to the first group. See [Stations and Playlists](Stations-and-Playlists).
+resume, and its **Group**. See [Stations and Playlists](Stations-and-Playlists).
 
 ## Colours
 Every colour on the page can be changed. In **Maintenance**, pick **User** under Colours: Homewave copies its

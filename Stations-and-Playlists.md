@@ -21,16 +21,18 @@ and less than 5.
 - **Resume:** **On** carries on where you left off in every album you started.
 - **Plex:** **Add to Plex playlists** makes a smart playlist in Plex from the station. It is kept in step when
   you save the station. Tap again to remove it.
-- **Pin to the top:** moves the station to the first group. Pinned stations are listed in alphabetical order.
+- **Group:** which of the three groups the station is shown in. A new station starts in the group whose
+  **+ New** button you pressed.
 - **Save**, **Cancel** or **Delete**.
 
 Homewave no longer makes **All Music** and **Favourites** itself. A new station with every library and no
 genre does what All Music did, and one with the rating rule **Track rating is 5 stars** does what Favourites
-did. Ones you already have are kept, and can be edited, pinned or deleted like any other station.
+did. Ones you already have are kept, and can be edited, moved or deleted like any other station.
 
 ### Groups
 The stations are shown in three groups, named **Playlists**, **Decades** and **Stations** to start with. Click
-a group's name to rename it; its **+ New** button follows the name.
+a group's name to rename it; its **+ New** button follows the name. The arrow next to the first group's name
+folds all the stations away. **Group** in the station editor moves a station to another group.
 
 Your changes stay when stations are updated from Plex.
 

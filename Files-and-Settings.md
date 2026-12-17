@@ -5,7 +5,7 @@ Each user's settings are in `~/Homewave`:
 
 | file | contents |
 |---|---|
-| `config.json` | Plex, libraries, web player, schedule, night mode, playlists, crossfade, Guest DJ, pins, group names and colours |
+| `config.json` | Plex, libraries, web player, schedule, night mode, playlists, crossfade, Guest DJ, station groups and their names, and colours |
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
