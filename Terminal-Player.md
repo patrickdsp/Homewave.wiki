@@ -20,7 +20,7 @@ Every key is also listed at the bottom of the screen.
 | R | repeat |
 | F | favourite (5 stars, again to put the old rating back) |
 | B | similar albums |
-| A | similar artists |
+| M | similar songs |
 | G | Guest DJ: the next one, then Off |
 | L | lyrics |
 | N | night mode |

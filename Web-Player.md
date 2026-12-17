@@ -34,7 +34,7 @@ search and browsing, and the stations. Hover over anything to see what it does.
 - **Stars:** your rating, 0 to 5 with half stars, saved in Plex. The critic rating shows when Plex has one.
 - **Heart:** 5 stars in one tap. Tap it again to put back the rating the song had before.
 - **Similar albums:** a new radio from albums like this one.
-- **Similar artists:** a new radio of this artist and artists that sound like them, shuffled.
+- **Similar songs:** a new radio of up to 300 songs that sound like this one, shuffled.
 - **Guest DJ:** picks songs to play between the station's songs, like Plexamp's DJs. Pick one from the list,
   or Off. The songs it adds are marked **DJ** in the playlist.
 
