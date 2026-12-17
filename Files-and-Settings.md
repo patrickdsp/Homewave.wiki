@@ -18,7 +18,8 @@ Each user's settings are in `~/Homewave`:
 | `README.md` | the guide, copied here by setup and updates |
 
 The folder also holds generated track lists, years, playback positions, and `cache/library.json`: every song in
-your music libraries, for song search, rebuilt every six hours.
+your music libraries, for song search, rebuilt every six hours, and `cache/line-rates.json`: the rates each line
+out supports.
 
 `config.json` is safe to edit by hand. Counting plays is set in **System details > Connections**, crossfade and
 forgetting resume spots in **System details > Playback**. Schedule and

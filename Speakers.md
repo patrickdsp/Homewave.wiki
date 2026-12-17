@@ -66,6 +66,10 @@ has a speaker, and an empty group is kept until you remove it with **×**. Bluet
 The server's own audio outputs (line out, headphones, HDMI with a screen connected, a USB interface) show under
 **Audio outputs on this server**. Tap **Add**. They need no connecting and play each song at its own rate.
 
+The menu in a line out's row sets its sample rate. **Auto** plays each song at its own rate. Pick one rate if
+your amplifier or DAC clicks or mutes when the rate changes; songs are then converted to it. The menu lists only
+the rates the output supports, read from its hardware the first time it is idle.
+
 ## Playing in a browser
 The browser button at the bottom of the player plays the radio in the browser you are using, as the speaker.
 Tap it again, or a speaker button, to send the sound back.
