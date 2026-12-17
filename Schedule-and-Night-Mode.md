@@ -11,7 +11,7 @@ Each entry runs until the next one. The entry playing now is highlighted. Tap **
 schedule, the radio stays on the station you pick.
 
 ## Night mode
-Night mode gently cuts the bass on the speakers. Set it in **System details > Night mode**:
+Night mode gently cuts the bass on the speakers. Set it in **System details > Playback > Night mode**:
 - **Times:** add a time range, for example from `22:00` to `08:00`. Night mode turns on by itself during it.
   Tap **×** to remove one. With no times, it only turns on by hand.
 - **Bass cut:** a low shelf, set in dB at a frequency in Hz. The default is -6 dB at 150 Hz. Tap **Save**.

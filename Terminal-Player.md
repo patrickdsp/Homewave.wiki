@@ -19,9 +19,8 @@ Every key is also listed at the bottom of the screen.
 | S | shuffle |
 | R | repeat |
 | F | favourite (5 stars, again to put the old rating back) |
-| M | similar songs |
 | B | similar albums |
-| G | same genre |
+| G | Guest DJ: the next one, then Off |
 | L | lyrics |
 | N | night mode |
 | O | radio on or off |
@@ -31,7 +30,10 @@ Every key is also listed at the bottom of the screen.
 | mouse wheel, Page Up / Page Down | scroll |
 | X | exit |
 
-System details in the terminal also switches **Count as played** and **Forget resume spots** on or off. Their
-numbers are set on the web player.
+System details in the terminal also switches **Crossfade between albums**, **Count as played** and **Forget
+resume spots** on or off. Their numbers are set on the web player.
+
+The station groups use the names given on the web player, and the colours follow the web player's dark look:
+blue for what is on, grey for the rest.
 
 When the radio is off, the terminal player starts the scheduled (or last) station after 10 seconds.

@@ -5,7 +5,7 @@ Each user's settings are in `~/Homewave`:
 
 | file | contents |
 |---|---|
-| `config.json` | Plex, libraries, web player, schedule, night mode and playlists |
+| `config.json` | Plex, libraries, web player, schedule, night mode, playlists, crossfade, Guest DJ, pins, group names and colours |
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
@@ -14,11 +14,14 @@ Each user's settings are in `~/Homewave`:
 | `airplay2.conf` | AirPlay 2 settings, including saved speaker passwords. Keep it private |
 | `aes67.conf` | the AES67 stream, written by Homewave while AES67 is on |
 | `tls/` | the web player's certificate, for `https` |
+| `colours-user.css` | your own colours for the web player, made when you pick **User** colours. See [Web Player](Web-Player#colours) |
 | `README.md` | the guide, copied here by setup and updates |
 
-The folder also holds generated track lists, years and playback positions.
+The folder also holds generated track lists, years, playback positions, and `cache/library.json`: every song in
+your music libraries, for song search, rebuilt every six hours.
 
-`config.json` is safe to edit by hand. Counting plays and forgetting resume spots are set in **Tools**. Schedule and
+`config.json` is safe to edit by hand. Counting plays is set in **System details > Connections**, crossfade and
+forgetting resume spots in **System details > Playback**. Schedule and
 night mode changes are picked up by themselves. Other changes need a restart of the web player:
 
 ```bash

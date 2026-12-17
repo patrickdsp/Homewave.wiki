@@ -6,7 +6,7 @@ one device:
   radio on/off, and your stations as its sources.
 - **Speaker:** the speaker or AirPlay 2 group it plays on.
 - **Night mode:** a switch.
-- **Buttons:** Favourite, Similar songs, Similar albums and Same genre.
+- **Buttons:** Favourite and Similar albums.
 
 Use them in dashboards and automations, for example to start a station on a speaker in the morning.
 
@@ -22,10 +22,10 @@ Home Assistant finds Homewave on the network by itself: it shows under **Setting
 **Add**.
 
 If it doesn't show, choose **Add integration > Homewave** and enter the address and port from the web player's
-**System details > Tools > Home Assistant** row.
+**System details > Connections > Home Assistant** row.
 
-Homewave announces itself only while **Home Assistant** is **On** in Tools. Home Assistant on another network
-(VLAN) needs mDNS forwarded by your router, or the address entered by hand.
+Homewave announces itself only while **Home Assistant** is **On** in **System details > Connections**. Home
+Assistant on another network (VLAN) needs mDNS forwarded by your router, or the address entered by hand.
 
 ## Apple Home
 Home Assistant's HomeKit Bridge can pass Homewave on to Apple Home, where it shows as a receiver: on/off,

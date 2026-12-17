@@ -31,9 +31,10 @@ the connection".
   Set it to "Anyone on the same network" again in System Settings > General > AirDrop & Handoff.
 
 ## AES67 doesn't play
-- **Tools** shows "No PTP master found": the network has no PTP master on domain 0, or the
+- **System details > Speakers** shows "No PTP master found": the network has no PTP master on domain 0, or the
   [ports](Installation#3-open-the-ports) 319 and 320 are closed.
-- The stream doesn't show on the receiver: check the ports in **Tools > Check ports**, and that the receiver is on
+- The stream doesn't show on the receiver: check the ports in **System details > Maintenance > Check ports**, and
+  that the receiver is on
   the same network as the card shown in the tooltip next to the rate.
 - Gear on another network (VLAN) needs multicast and PTP routed to it by your network.
 

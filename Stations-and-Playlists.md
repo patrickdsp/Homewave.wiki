@@ -21,7 +21,16 @@ and less than 5.
 - **Resume:** **On** carries on where you left off in every album you started.
 - **Plex:** **Add to Plex playlists** makes a smart playlist in Plex from the station. It is kept in step when
   you save the station. Tap again to remove it.
+- **Pin to the top:** moves the station to the first group. Pinned stations are listed in alphabetical order.
 - **Save**, **Cancel** or **Delete**.
+
+Homewave no longer makes **All Music** and **Favourites** itself. A new station with every library and no
+genre does what All Music did, and one with the rating rule **Track rating is 5 stars** does what Favourites
+did. Ones you already have are kept, and can be edited, pinned or deleted like any other station.
+
+### Groups
+The stations are shown in three groups, named **Playlists**, **Decades** and **Stations** to start with. Click
+a group's name to rename it; its **+ New** button follows the name.
 
 Your changes stay when stations are updated from Plex.
 
@@ -29,17 +38,22 @@ Your changes stay when stations are updated from Plex.
 **+ New decade** makes a station from a year rule, for example **Year is between 1970 and 1979**. Year rules
 also work together with genres, styles and moods, to limit a station to those years.
 
-## Plex playlists and Favourites
-In **System details > Plex playlists**:
-- Switch on **Station** to play a Plex playlist as a station.
-- Tap the **heart** next to a playlist to play it as your Favourites station.
+## Plex playlists
+In **System details > Connections > Playlist stations**, switch on **Station** to play a Plex playlist as a
+station.
+
+## Saving what plays as a station
+Open **Playlist** in **Track details**. When what plays isn't a station already (a mix, a Sonic Adventure, an
+album, an artist, a genre and the like), **Save as station** keeps it: Homewave makes a Plex playlist with the
+same songs, marked **(Hw)**, and a station that plays it. Albums and made lists keep their order; the rest
+shuffle. Deleting the station deletes that Plex playlist too.
 
 ## Libraries, order and resume
 Each station picks its libraries, whether it shuffles or plays in order, and whether it resumes. This works well
 for audiobooks and DJ sets: one station per library, in order, with Resume on.
 
-Saved spots are forgotten when an album ends, or after the number of days set in **Tools** (60 by default).
-Turn that off in **Tools** to keep them until the album ends.
+Saved spots are forgotten when an album ends, or after the number of days set in **System details > Playback**
+(60 by default). Turn that off there to keep them until the album ends.
 
 ## The playlist
 In **Track details**, tap **Playlist** to see the songs coming up and jump to any of them. Tap the arrow next to
