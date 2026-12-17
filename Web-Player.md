@@ -47,8 +47,8 @@ search and browsing, and the stations. Hover over anything to see what it does.
   | Groupie | another song by the same artist, and keeps going from its own picks |
   | Twofer | one more song by the same artist |
 
-  Stretch, Freeze and Gemini, the Sonic Adventure and **With similar artists** in the mix builder use Plex's
-  sonic analysis, so they need your music to be sonically analysed in Plex.
+  Stretch, Freeze and Gemini, Similar songs, Similar albums and the Sonic Adventure use Plex's sonic analysis,
+  which needs Plex Pass. See [Plex Pass](Home#plex-pass).
 - **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
 - **Night:** turns [night mode](Schedule-and-Night-Mode) on or off now.
 

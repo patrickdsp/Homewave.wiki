@@ -26,6 +26,20 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Files and Settings](Files-and-Settings): where everything is kept
 - [Troubleshooting](Troubleshooting): when something does not work
 
+## Plex Pass
+Homewave works with a free Plex account. Plex Pass adds Plex's sonic analysis, which a few features use.
+
+| without Plex Pass | with Plex Pass, also |
+|---|---|
+| stations from genres, styles, moods, decades and ratings | Similar songs and Similar albums |
+| your Plex playlists, the schedule and night mode | Sonic Adventure |
+| every speaker, crossfade and the line out rates | Guest DJs Stretch, Freeze and Gemini |
+| search, browse, star ratings and the mix builder | sound-based picks for **With similar artists** |
+| Guest DJs Contempo, Groupie and Twofer | |
+
+Without Plex Pass, **With similar artists** in the mix builder uses Plex's list of similar artists instead.
+Lyrics come from Plex, where they are a Plex Pass feature.
+
 ## Good to know
 - Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time.
 - The stream to a browser is lossless: never re-encoded to a lossy format.
