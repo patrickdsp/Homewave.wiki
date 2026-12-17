@@ -31,7 +31,7 @@ Every key is also listed at the bottom of the screen.
 | mouse wheel, Page Up / Page Down | scroll |
 | X | exit |
 
-System details in the terminal also switches **Crossfade between albums**, **Count as played** and **Forget
+System details in the terminal also switches **Crossfade between songs**, **Count as played** and **Forget
 resume spots** on or off. Their numbers are set on the web player.
 
 The station groups use the names given on the web player, and the colours follow the web player's dark look:

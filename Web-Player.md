@@ -66,11 +66,12 @@ not connected), the Bluetooth codec and signal, the player's CPU use and the dat
 
 - **Schedule:** change stations or switch off at set times. See [Schedule and Night Mode](Schedule-and-Night-Mode).
 - **Playback:**
-  - **Crossfade between albums:** on or off, and how many seconds (up to 12). Songs of one album stay
-    gapless; songs of different albums overlap. Two players take turns, so the change is smooth.
+  - **Crossfade between songs:** on or off, and how many seconds (up to 12). Two players take turns, so one
+    song flows into the next. Songs of one album stay gapless.
   - **Forget resume spots after:** on or off, and how many days a saved spot in an album is kept (60 by
     default). When off, spots are kept until the album ends.
-  - **Night mode:** the times and the bass cut. See [Schedule and Night Mode](Schedule-and-Night-Mode).
+  - **Night mode bass cut** and **Night mode from:** how much bass is lowered, and the times. See
+    [Schedule and Night Mode](Schedule-and-Night-Mode).
 - **Speakers:** add, pair, rename, order, group, disconnect and remove speakers, and whether network speakers
   play through AirPlay or AES67. See [Speakers](Speakers) and [AES67](AES67).
 - **Connections:**
