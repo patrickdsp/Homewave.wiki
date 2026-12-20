@@ -36,6 +36,11 @@ Every key is also listed at the bottom of the screen.
 | mouse wheel, Page Up / Page Down | scroll |
 | X | exit |
 
+Text pasted into the screen by accident is ignored, so a command meant for the shell can't press these keys. The search
+box takes pasted text.
+
+The Search page lists the internet radio stations and podcasts you follow.
+
 Settings in the terminal also switches **Crossfade between songs**, **Count as played** and **Forget
 resume spots** on or off. Their numbers are set on the web player.
 

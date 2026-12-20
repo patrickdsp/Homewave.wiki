@@ -6,6 +6,7 @@ Setup builds stations from the genres and styles in your libraries. Tap a statio
 ### Making or editing a station
 Tap **+ New station**, or the pencil on a station:
 - **Name:** the station's name.
+- **Music:** **Plex**, [**Local Folders**](Folder-Stations), or both, mixed in one station.
 - **Genres, styles and moods:** what it plays, and what it leaves out. Choose **Include** or **Exclude**, search, and
   tap a name to add it. In the list, **+** is included and **−** excluded: tap a name to switch it, or its × to take
   it out. A mood counts when the track, its album or its artist has it.
@@ -21,7 +22,8 @@ and less than 5.
 - **Resume:** **On** carries on where you left off in every album you started.
 - **Plex:** **Add to Plex playlists** makes a smart playlist in Plex from the station. It is kept in step when
   you save the station. Tap again to remove it.
-- **Podcasts:** podcasts you follow, to play between the songs. See [Podcasts](Podcasts).
+- **Podcasts** and **Internet radio:** ones you follow, to play between the songs. Each has a × to take it out, and the ×
+  next to the list takes out all. See [Podcasts](Podcasts) and [Internet radio](Internet-Radio).
 - **Group:** which group the station is shown in. A new station starts in the group whose
   **+ New** button you pressed.
 - **Duplicate** makes a copy with the same rules under a new name.

@@ -7,8 +7,10 @@ The schedule changes stations, or switches the radio off, at set times every day
 2. Pick a station, or Off.
 3. Tap **Add**.
 
-Each entry runs until the next one. The entry playing now is highlighted. Tap **×** to remove one. With no
-schedule, the radio stays on the station you pick.
+Each entry runs until the next one. The entry playing now is highlighted. To change a time, type over
+it and press Enter; its station stays. Tap **×** to remove one. With no schedule, the radio stays on the station you pick.
+
+In a terminal, `homewave-setup schedule` changes the times too.
 
 ## Night mode
 Night mode gently cuts the bass on the speakers. Set it in **Settings > Playback**:

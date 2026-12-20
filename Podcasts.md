@@ -20,6 +20,6 @@ Feeds are read every hour. Episodes are played straight from the podcast's serve
 
 ## Mix podcasts with music
 - **In a station:** in the station editor, pick podcasts to play between the songs: one episode after every 3, 5, 10 or
-  20. A station can also be podcasts only. Episodes heard to the end are left out.
+  20. For podcasts only, turn **Plex** and **Local Folders** off under **Music**. Episodes heard to the end are left out.
 - **In the queue:** **Play next** and **Add to queue** put an episode between the songs that play. Saved as a station,
   such a queue keeps its order. Homewave keeps it itself, as Plex cannot hold podcasts.

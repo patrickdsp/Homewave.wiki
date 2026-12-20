@@ -3,22 +3,21 @@
 Open the address setup showed you, for example `http://<server-address>:7682`, in any browser at home. Phones
 work too; see [Phones and the Lock Screen](Phones-and-the-Lock-Screen).
 
-Home, Search, Stations and Settings each have a page, with the menu at the top. Under the menu a bar shows what plays,
-on every page. Hover over anything to see what it does.
+Home, Search, Stations and Settings each have a page, with the menu at the top. Home has the whole player; on the other
+pages a bar under the menu shows what plays. Hover over anything to see what it does.
 
 ## The play bar
-- **Tap it** to open [Now Playing](#now-playing).
+On Search, Stations and Settings, and on Home once you scroll past the player's buttons.
+- **Tap it** to open [Now Playing](#now-playing). On Home it takes you back up to the player.
 - **The blue line** shows where the song is. Click or drag it to move through the song.
 - A red **Live** shows while a live stream plays, here, on its station and in the list of stations found.
 - Previous, play or pause, next, and the speaker with its volume. On a phone: play or pause, and next.
 
 ## Home
-Under the play bar:
-- **DJ, Similar albums, Similar songs:** these change what plays. See [Controls](#controls).
-- **Queue, Lyrics, Details, Night:** the same as on Now Playing. The first three open and close below.
+At the top is the whole player, the same as on [Now Playing](#now-playing), with all its [controls](#controls).
 
 Then:
-- **Your stations:** the ones you used last. **All stations** opens the Stations page.
+- **Recent stations:** the last 4 you used, the one playing first. **All stations** opens the Stations page.
 - **Continue listening:** stations with Resume on, and podcast episodes you started. The × takes one off the list and
   keeps its place.
 - **Recently played:** the last songs. Tap one to play it next.
@@ -35,7 +34,7 @@ Tap the play bar to open it. Tap anywhere on its top to close it.
   genre) can be kept with **Save as station**.
 - **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
 - **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, and the file's
-  format, sample rate, loudness and library.
+  format, sample rate, loudness and library. For internet radio and podcasts, a link to their website when they have one.
 
 A song that can't be played is skipped, and the page says which one and why.
 
@@ -83,7 +82,8 @@ Grey means off, blue means on.
 At the top it shows the speaker in use (a red broken chain when it is
 not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
 
-- **Audio Sources:** Plex and podcasts, and what each can do.
+- **Audio Sources:** internet radio, local folders, Plex and podcasts, what each can do, and your
+  [music folders](Folder-Stations).
 - **Schedule:** change stations or switch off at set times. See [Schedule and Night Mode](Schedule-and-Night-Mode).
 - **Playback:**
   - **Crossfade between songs:** on or off, and how many seconds (up to 12). Two players take turns, so one
@@ -121,7 +121,8 @@ Off and On save at once; a number saves when you press Enter or leave the box.
 ## Search and browse
 - **Search:** type at least two letters. **All** finds artists, albums, songs and the podcasts you follow at once, or
   pick one of them. Results are grouped by library. Tap a result to play it. The × clears the box.
-- **Podcasts:** press Enter or tap **Find** to look for new ones. See [Podcasts](Podcasts).
+- **Internet radio and Podcasts:** the ones you follow show here while nothing is searched. Press Enter or tap **Find** to
+  look for new ones. See [Internet radio](Internet-Radio) and [Podcasts](Podcasts).
 - **Mix builder:** tap **+ Mix** next to artists and albums, then **Play mix**: only these, or with similar
   artists. **Clear** starts over.
 - **Sonic Adventure:** tap **+ Adventure** next to two songs, a start and an end, then **Play adventure**: a path
