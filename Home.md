@@ -17,6 +17,7 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Web Player](Web-Player): every button and section of the player
 - [Stations and Playlists](Stations-and-Playlists): stations, decades, Plex playlists, libraries and resume
 - [Podcasts](Podcasts): find, follow and play podcasts, and mix them with your music
+- [Folder stations](Folder-Stations): music on the server that is not in Plex
 - [Internet radio](Internet-Radio): live stations from all over the world
 - [Speakers](Speakers): Bluetooth and AirPlay 2 speakers, and the server's line out
 - [AES67](AES67): a stream for AES67 and RAVENNA gear

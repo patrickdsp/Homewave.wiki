@@ -1,7 +1,10 @@
 # Internet radio
 
 - Live stations from all over the world, without an account. Pick **Radio** on the **Search** page and type a name or a
-  genre, or pick a country or genre. Tap a station to try it, and **Add** to keep it.
+  genre, or pick a country or genre. The genres are those the stations of that
+  country give, such as MPB for Brazil. For many countries you can pick a state or province too. For a city, pick the
+  country and type its name.
+- The play button plays a station straight away, and **Add** keeps it in your stations.
 - Stations are looked up in the free directory [Radio Browser](https://www.radio-browser.info), which gets the words you
   search for, but only when you press Enter, tap **Find** or pick a country or genre.
 - An added station is a station like any other: it has a group (**Internet Radio** to start with), and works in the

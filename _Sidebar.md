@@ -8,6 +8,7 @@
 
 **Using Homewave**
 - [Stations and Playlists](Stations-and-Playlists)
+- [Folder stations](Folder-Stations)
 - [Podcasts](Podcasts)
 - [Internet radio](Internet-Radio)
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen)
