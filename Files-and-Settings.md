@@ -9,7 +9,7 @@ Each user's settings are in `~/Homewave`:
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
-| `sources.json` | the podcasts you follow |
+| `sources.json` | the podcasts you follow, and your internet radio stations |
 | `places.json` | how far each podcast episode was played |
 | `lists/` | saved lists with podcasts in them |
 | `backups/` | settings backups made in the terminal, and the copy **Undo** uses |

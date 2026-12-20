@@ -9,6 +9,7 @@
 **Using Homewave**
 - [Stations and Playlists](Stations-and-Playlists)
 - [Podcasts](Podcasts)
+- [Internet radio](Internet-Radio)
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen)
 - [Schedule and Night Mode](Schedule-and-Night-Mode)
 - [Terminal Player](Terminal-Player)

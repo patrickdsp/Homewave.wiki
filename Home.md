@@ -17,6 +17,7 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Web Player](Web-Player): every button and section of the player
 - [Stations and Playlists](Stations-and-Playlists): stations, decades, Plex playlists, libraries and resume
 - [Podcasts](Podcasts): find, follow and play podcasts, and mix them with your music
+- [Internet radio](Internet-Radio): live stations from all over the world
 - [Speakers](Speakers): Bluetooth and AirPlay 2 speakers, and the server's line out
 - [AES67](AES67): a stream for AES67 and RAVENNA gear
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen): listening on a phone, lock screen controls
@@ -45,4 +46,5 @@ Lyrics from Plex's online service need Plex Pass; lyric files (`.lrc`) next to y
 - Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time.
 - The stream to a browser is lossless: never re-encoded to a lossy format.
 - Homewave talks to your Plex server and your speakers. Signing in at setup is the one time it talks to plex.tv.
-  Outside services are used only for [podcasts](Podcasts).
+  Outside services are used only for [podcasts](Podcasts) and
+  [internet radio](Internet-Radio).
