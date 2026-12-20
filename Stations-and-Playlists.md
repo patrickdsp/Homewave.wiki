@@ -6,9 +6,9 @@ Setup builds stations from the genres and styles in your libraries. Tap a statio
 ### Making or editing a station
 Tap **+ New station**, or the pencil on a station:
 - **Name:** the station's name.
-- **Includes and Excludes:** the genres, styles and moods it plays, and the ones it leaves out. Search under
-  **Add a genre, style or mood**, choose **Include** or **Exclude**, and tap one to add it. Tap one in the list
-  to take it out. A mood counts when the track, its album or its artist has it.
+- **Genres, styles and moods:** what it plays, and what it leaves out. Choose **Include** or **Exclude**, search, and
+  tap a name to add it. In the list, **+** is included and **−** excluded: tap a name to switch it, or its × to take
+  it out. A mood counts when the track, its album or its artist has it.
 - **Years:** optional rules, like Plex's smart playlists: **Year** is, is not, is greater than, is less than,
   or is between two years. **+ Add a year rule** adds one.
 - **Rating:** optional rules: **Track rating** is, is not, is greater than or is less than a number of stars.

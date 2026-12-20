@@ -9,12 +9,13 @@ on every page. Hover over anything to see what it does.
 ## The play bar
 - **Tap it** to open [Now Playing](#now-playing).
 - **The blue line** shows where the song is. Click or drag it to move through the song.
+- A red **Live** shows while a live stream plays, here, on its station and in the list of stations found.
 - Previous, play or pause, next, and the speaker with its volume. On a phone: play or pause, and next.
 
 ## Home
 Under the play bar:
-- **Queue, Lyrics, Details, Night:** the same as on Now Playing. The first three open and close below.
 - **DJ, Similar albums, Similar songs:** these change what plays. See [Controls](#controls).
+- **Queue, Lyrics, Details, Night:** the same as on Now Playing. The first three open and close below.
 
 Then:
 - **Your stations:** the ones you used last. **All stations** opens the Stations page.
