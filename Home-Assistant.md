@@ -3,7 +3,7 @@
 With the [Homewave integration](https://github.com/patrickdsp/homewave-ha), Homewave shows in Home Assistant as
 one device:
 - **Media player:** song, artist, album and cover, play/pause, next/previous, seek, volume, shuffle, repeat,
-  radio on/off, and your stations as its sources: Plex music, podcasts, internet radio and folder stations.
+  radio on/off, and your stations as its sources: Plex music, podcasts, internet radio and local folders.
 - **Speaker:** the speaker or AirPlay 2 group it plays on.
 - **Night mode:** a switch.
 - **Buttons:** Favourite, Similar albums and Similar songs. Similar songs needs Homewave 2.0.1 or newer.

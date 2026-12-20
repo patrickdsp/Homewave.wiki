@@ -79,8 +79,7 @@ Grey means off, blue means on.
 - **Radio:** turns the radio on or off.
 
 ## Settings
-At the top it shows the speaker in use (a red broken chain when it is
-not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
+At the top it shows the speaker in use (a red broken chain when it is not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
 
 - **Audio Sources:** internet radio, local folders, Plex and podcasts, what each can do, and your
   [music folders](Folder-Stations).
@@ -110,7 +109,7 @@ not connected), the Bluetooth codec and signal, the player's CPU use and the dat
     list.
   - **Colours:** Default or User. See [Colours](#colours).
   - **Settings backup:** **Back up** downloads a file with your stations, groups, schedule, playback, speakers,
-    podcasts and colours. **Restore** shows what is in a file before it changes anything, and **Undo** takes the last
+    podcasts, internet radio and colours. **Restore** shows what is in a file before it changes anything, and **Undo** takes the last
     restore back. Passwords and the Plex sign-in are never in the file, nor are podcast addresses that hold a personal
     key.
 - **Light, Dark, Auto:** the look on this device. Auto follows the device's own setting.
@@ -119,7 +118,7 @@ not connected), the Bluetooth codec and signal, the player's CPU use and the dat
 Off and On save at once; a number saves when you press Enter or leave the box.
 
 ## Search and browse
-- **Search:** type at least two letters. **All** finds artists, albums, songs and the podcasts you follow at once, or
+- **Search:** type at least two letters. **All** finds artists, albums, songs, podcasts and radio stations at once, or
   pick one of them. Results are grouped by library. Tap a result to play it. The × clears the box.
 - **Internet radio and Podcasts:** the ones you follow show here while nothing is searched. Press Enter or tap **Find** to
   look for new ones. See [Internet radio](Internet-Radio) and [Podcasts](Podcasts).
@@ -139,6 +138,8 @@ each device). **+ New group** adds one.
 
 Tap a station to play it. Tap its pencil to edit it: its name, what it includes, its libraries, order and
 resume, and its **Group**. See [Stations and Playlists](Stations-and-Playlists).
+
+Below the groups are the internet radio stations and podcasts you follow.
 
 ## Colours
 Every colour on the page can be changed. In **Maintenance**, pick **User** under Colours: Homewave copies its

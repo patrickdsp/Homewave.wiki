@@ -1,11 +1,11 @@
 # AES67
 
 Homewave can send one 2-channel AES67 stream for AES67 and RAVENNA gear, and Dante gear with AES67 turned on.
+It is tested on a RAVENNA network; other AES67 gear is expected to work.
 
 ## Turning it on
 In **Settings > Speakers > Network output**, set **Network speakers play through** to **AES67**. AirPlay is
-switched off completely, and **AES67**
-is added to the speakers. AirPlay 2 and AES67 both use the PTP ports, so one runs at a time. Switching back to
+switched off completely, and **AES67** is added to the speakers. AirPlay 2 and AES67 both use the PTP ports, so one runs at a time. Switching back to
 AirPlay unloads AES67 the same way, and the radio goes back to the speaker it played on before.
 
 ## The stream
@@ -25,8 +25,7 @@ AirPlay unloads AES67 the same way, and the radio goes back to the speaker it pl
 
 ## Clock
 Homewave follows your network's PTP master (domain 0) and never becomes the master. **Settings > Speakers**
-shows "Following the
-PTP master" with how close it is.
+shows "Following the PTP master" with how close it is.
 
 The packages for Ubuntu 26.04 and Debian 13 include a ptp4l that also follows masters that announce the lowest
 rank (class 255), as some RAVENNA gear does. The `_all` package uses the system's ptp4l, which ignores those

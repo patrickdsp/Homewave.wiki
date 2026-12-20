@@ -68,15 +68,28 @@ Incoming ports on the server:
 
 The AES67 stream itself only goes out (multicast, UDP 5004), so it needs no open port.
 
-Bluetooth needs no network ports. If UFW is enabled, setup offers to open them for your local network;
-`homewave-setup ports` does it again at any time, and **Settings > Maintenance > Check ports** shows which are
-open. By hand, with
-`<local-network>` replaced by your own:
+Bluetooth needs no network ports, and Homewave uses IPv4 only, so it needs no IPv6 rules. PipeWire uses ports 6001 and
+6002 first, and moves up one port only if one is already in use.
+
+If UFW is enabled, setup shows the networks this server is on and asks which ones to let in. Press Enter for your local
+network, or type others, such as a VLAN with speakers or a VPN, separated by commas. It adds only the rules that are
+missing; your other rules are never changed or removed. `homewave-setup ports` does it again at any time, and
+**Settings > Maintenance > Check ports** shows which ports those networks can reach.
+
+By hand, with `<local-network>` replaced by your own:
 
 ```bash
 sudo ufw allow from <local-network> to any port 7682 proto tcp
 sudo ufw allow from <local-network> to any port 5353,6001:6002,319,320,9875,6011,6012 proto udp
 ```
+
+The web player has no login: anyone on the networks you let in can use it, so do not open it to the internet. Other
+websites open in a browser on your network cannot control it.
+
+### Using a name of your own
+Over plain `http`, the player answers to addresses and to names on a home network (`plex`, `plex.local`, `plex.lan`). If
+you reach it by a name of your own, for example through a reverse proxy, add that name to `web` in
+`~/Homewave/config.json`: `"names": ["radio.example.com"]`. Over `https` any name works.
 
 ## Updating
 Download the newer package of the same kind and install it the same way:

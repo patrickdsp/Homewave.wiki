@@ -47,5 +47,7 @@ Lyrics from Plex's online service need Plex Pass; lyric files (`.lrc`) next to y
 - Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time.
 - The stream to a browser is lossless: never re-encoded to a lossy format.
 - Homewave talks to your Plex server and your speakers. Signing in at setup is the one time it talks to plex.tv.
-  Outside services are used only for [podcasts](Podcasts) and
-  [internet radio](Internet-Radio).
+  Outside services are used only for [podcasts](Podcasts) and [internet radio](Internet-Radio): searching for a podcast
+  asks Apple's podcast directory, and the feeds, pictures and episodes of those you follow come from their own servers.
+  Searching for a radio station asks radio-browser.info, which sees the words and your server's internet address. A
+  station, and the server its logo is on, see that address too when you listen or its logo is shown.

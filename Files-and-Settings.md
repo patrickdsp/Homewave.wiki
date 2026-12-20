@@ -9,6 +9,7 @@ Each user's settings are in `~/Homewave`:
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
+| `recent.json` | the last 60 songs played, for the Home page |
 | `sources.json` | the podcasts you follow, and your internet radio stations |
 | `places.json` | how far each podcast episode was played |
 | `lists/` | saved lists with podcasts in them |
@@ -22,13 +23,18 @@ Each user's settings are in `~/Homewave`:
 | `colours-user.css` | your own colours for the web player, made when you pick **User** colours. See [Web Player](Web-Player#colours) |
 | `README.md` | the guide, copied here by setup and updates |
 
-The folder also holds generated track lists, years, playback positions, and `cache/library.json`: every song in
-your music libraries, for song search, rebuilt every six hours, and `cache/line-rates.json`: the rates each line
-out supports.
+The folder also holds generated track lists, years and playback positions, and a `cache` folder:
+
+| file | contents |
+|---|---|
+| `library.json` | every song in your music libraries, for song search, rebuilt every six hours |
+| `folders.json`, `folder-gain.json` | titles and loudness of the songs in local folders |
+| `podcasts/` | the feeds of the podcasts you follow |
+| `line-rates.json` | the rates each line out supports |
 
 `config.json` is safe to edit by hand. Counting plays is set in **Settings > Connections**, crossfade and
-forgetting resume spots in **Settings > Playback**. Schedule and
-night mode changes are picked up by themselves. Other changes need a restart of the web player:
+forgetting resume spots in **Settings > Playback**. Schedule and night mode changes are
+picked up by themselves. Other changes need a restart of the web player:
 
 ```bash
 systemctl --user restart homewave-gui

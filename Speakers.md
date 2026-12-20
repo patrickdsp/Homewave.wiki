@@ -1,7 +1,7 @@
 # Speakers
 
-Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time, and only to the speakers you add. Manage them in
-**Settings > Speakers**. For AES67, see [AES67](AES67).
+Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time, and only to the speakers you add.
+Manage them in **Settings > Speakers**. For AES67, see [AES67](AES67).
 
 ## The speaker list
 Each speaker you added has:
@@ -32,7 +32,8 @@ Devices already paired with the server show under **Paired with the server, not 
 - The signal strength of every Bluetooth speaker shows in `homewave-report`.
 
 ## AirPlay 2 speakers
-AirPlay 2 comes with the packages for Ubuntu 26.04 and Debian 13. AirPlay speakers on your network show by
+AirPlay 2 comes with the packages for Ubuntu 26.04 and Debian 13. It is tested with a Mac's AirPlay Receiver; other
+AirPlay 2 speakers are expected to work. AirPlay speakers on your network show by
 themselves, listed as "AirPlay 2".
 
 ### Adding one
@@ -40,7 +41,8 @@ themselves, listed as "AirPlay 2".
 2. If it asks to be paired, a field for its password or PIN appears. Enter it, tap **Pair**, and accept on the
    speaker if it asks. This is needed once per speaker, and only for speakers that ask.
 
-To see or change a saved password or PIN later, tap **Password** next to the speaker.
+To change a saved password or PIN later, tap **Password** next to the speaker. The saved one is not shown. To clear it,
+remove the speaker and add it again.
 
 ### A Mac as a speaker
 In System Settings > General > AirDrop & Handoff:

@@ -11,6 +11,9 @@ Run these as the user who runs the radio, without `sudo`.
 | `homewave-setup speakers` | sets up Bluetooth speakers |
 | `homewave-setup network` | changes the web player's network and port |
 | `homewave-setup ports` | shows the networks found, and opens the ports for the ones you pick in the firewall (ufw). Other rules are not changed |
+| `homewave-setup folders` | adds or removes [music folders](Folder-Stations) |
+| `homewave-setup schedule` | changes the [schedule](Schedule-and-Night-Mode) |
+| `homewave-setup night` | changes [night mode](Schedule-and-Night-Mode) |
 | `homewave-setup signin` | signs in to Plex again (shows the QR code) |
 | `homewave-recache` | rebuilds years, stations and all station track lists |
 | `homewave-stations` | lists the stations |

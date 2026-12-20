@@ -84,3 +84,7 @@ Stations are kept in `~/Homewave/stations.json`. Each station is a list of entri
 | `year:=1975`, `year:!=1975`, `year:>1975`, `year:<1975` | year is, is not, is greater than, is less than |
 | `rating:=4`, `rating:!=4`, `rating:>2`, `rating:<5` | rating is, is not, is greater than, is less than, in stars |
 | `playlist:<Plex playlist id>` | use a Plex playlist |
+| `source:podcasts~<podcast id>` | play this podcast's episodes between the songs |
+| `source:radio~<station id>` | play this internet radio station for a while between the songs |
+| `folder:<folder id>` | play this folder and its subfolders; made in the station editor |
+| `live:<station id>` | play this internet radio station; made with **Add** on the Search page |
