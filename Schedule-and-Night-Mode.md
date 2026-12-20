@@ -2,7 +2,7 @@
 
 ## Schedule
 The schedule changes stations, or switches the radio off, at set times every day. Set it in
-**System details > Schedule**:
+**Settings > Schedule**:
 1. Type a start time, 24-hour, for example `06:30`.
 2. Pick a station, or Off.
 3. Tap **Add**.
@@ -11,7 +11,7 @@ Each entry runs until the next one. The entry playing now is highlighted. Tap **
 schedule, the radio stays on the station you pick.
 
 ## Night mode
-Night mode gently cuts the bass on the speakers. Set it in **System details > Playback**:
+Night mode gently cuts the bass on the speakers. Set it in **Settings > Playback**:
 - **Night mode from:** add a time range, for example from `22:00` to `08:00`, and tap **Add**. Night mode turns
   on by itself during it.
   Tap **×** to remove one. With no times, it only turns on by hand.

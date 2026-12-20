@@ -1,7 +1,7 @@
 # Speakers
 
 Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time, and only to the speakers you add. Manage them in
-**System details > Speakers**. For AES67, see [AES67](AES67).
+**Settings > Speakers**. For AES67, see [AES67](AES67).
 
 ## The speaker list
 Each speaker you added has:

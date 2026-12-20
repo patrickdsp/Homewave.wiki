@@ -10,7 +10,7 @@ Run these as the user who runs the radio, without `sudo`.
 | `homewave-setup stations` | sets up the stations again |
 | `homewave-setup speakers` | sets up Bluetooth speakers |
 | `homewave-setup network` | changes the web player's network and port |
-| `homewave-setup ports` | lists the ports and opens them in the firewall (ufw) |
+| `homewave-setup ports` | shows the networks found, and opens the ports for the ones you pick in the firewall (ufw). Other rules are not changed |
 | `homewave-setup signin` | signs in to Plex again (shows the QR code) |
 | `homewave-recache` | rebuilds years, stations and all station track lists |
 | `homewave-stations` | lists the stations |

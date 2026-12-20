@@ -10,7 +10,7 @@ bluetoothctl info <speaker-address> | grep -E "Paired|Bonded|Trusted|Blocked|Con
 ```
 
 - **`Paired: no`, or `Bonded: no`:** the server has no saved pairing. Put the speaker in pairing mode and tap
-  **Pair** next to it in **System details > Speakers**.
+  **Pair** next to it in **Settings > Speakers**.
 - **`Blocked: yes`:** unblock it with `bluetoothctl unblock <speaker-address>`, then tap the speaker's button.
 - **Paired, but it refuses the connection:** another phone or computer is probably connected to it. Turn off
   Bluetooth on the other device, switch the speaker off and on, and tap its button again.
@@ -31,9 +31,9 @@ the connection".
   Set it to "Anyone on the same network" again in System Settings > General > AirDrop & Handoff.
 
 ## AES67 doesn't play
-- **System details > Speakers** shows "No PTP master found": the network has no PTP master on domain 0, or the
+- **Settings > Speakers** shows "No PTP master found": the network has no PTP master on domain 0, or the
   [ports](Installation#3-open-the-ports) 319 and 320 are closed.
-- The stream doesn't show on the receiver: check the ports in **System details > Maintenance > Check ports**, and
+- The stream doesn't show on the receiver: check the ports in **Settings > Maintenance > Check ports**, and
   that the receiver is on
   the same network as the card shown in the tooltip next to the rate.
 - Gear on another network (VLAN) needs multicast and PTP routed to it by your network.

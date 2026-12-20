@@ -9,6 +9,11 @@ Each user's settings are in `~/Homewave`:
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
+| `sources.json` | the podcasts you follow |
+| `places.json` | how far each podcast episode was played |
+| `lists/` | saved lists with podcasts in them |
+| `backups/` | settings backups made in the terminal, and the copy **Undo** uses |
+| `secrets/` | sign-ins of other sources, if any. Keep this folder private |
 | `speakers.json` | the speakers, in the order of the speaker buttons |
 | `token` | the Plex sign-in. Keep this file private |
 | `airplay2.conf` | AirPlay 2 settings, including saved speaker passwords. Keep it private |
@@ -21,8 +26,8 @@ The folder also holds generated track lists, years, playback positions, and `cac
 your music libraries, for song search, rebuilt every six hours, and `cache/line-rates.json`: the rates each line
 out supports.
 
-`config.json` is safe to edit by hand. Counting plays is set in **System details > Connections**, crossfade and
-forgetting resume spots in **System details > Playback**. Schedule and
+`config.json` is safe to edit by hand. Counting plays is set in **Settings > Connections**, crossfade and
+forgetting resume spots in **Settings > Playback**. Schedule and
 night mode changes are picked up by themselves. Other changes need a restart of the web player:
 
 ```bash

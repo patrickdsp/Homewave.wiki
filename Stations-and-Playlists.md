@@ -21,8 +21,10 @@ and less than 5.
 - **Resume:** **On** carries on where you left off in every album you started.
 - **Plex:** **Add to Plex playlists** makes a smart playlist in Plex from the station. It is kept in step when
   you save the station. Tap again to remove it.
-- **Group:** which of the three groups the station is shown in. A new station starts in the group whose
+- **Podcasts:** podcasts you follow, to play between the songs. See [Podcasts](Podcasts).
+- **Group:** which group the station is shown in. A new station starts in the group whose
   **+ New** button you pressed.
+- **Duplicate** makes a copy with the same rules under a new name.
 - **Save**, **Cancel** or **Delete**.
 
 Homewave no longer makes **All Music** and **Favourites** itself. A new station with every library and no
@@ -30,9 +32,13 @@ genre does what All Music did, and one with the rating rule **Track rating is 5 
 did. Ones you already have are kept, and can be edited, moved or deleted like any other station.
 
 ### Groups
-The stations are shown in three groups, named **Playlists**, **Decades** and **Stations** to start with. Click
-a group's name to rename it; its **+ New** button follows the name. The arrow next to the first group's name
-folds all the stations away. **Group** in the station editor moves a station to another group.
+The stations are shown in groups, named **Playlists**, **Decades** and **Stations** to start with. **+ New group** adds
+one, for each person at home for example. Click a group's name to rename or remove it; the stations of a removed group
+move to the Stations group, which always stays. Each group folds away with its arrow, remembered on each device.
+**Group** in the station editor moves a station to another group.
+
+Stations in different groups can have the same name. Where no groups are shown, such as the schedule and Home
+Assistant, the group is added to the name.
 
 Your changes stay when stations are updated from Plex.
 
@@ -41,11 +47,11 @@ Your changes stay when stations are updated from Plex.
 also work together with genres, styles and moods, to limit a station to those years.
 
 ## Plex playlists
-In **System details > Connections > Playlist stations**, switch on **Station** to play a Plex playlist as a
+In **Settings > Connections > Playlist stations**, switch on **Station** to play a Plex playlist as a
 station.
 
 ## Saving what plays as a station
-Open **Playlist** in **Track details**. When what plays isn't a station already (a mix, a Sonic Adventure, an
+Open **Queue**. When what plays isn't a station already (a mix, a Sonic Adventure, an
 album, an artist, a genre and the like), **Save as station** keeps it: Homewave makes a Plex playlist with the
 same songs, marked **(Hw)**, and a station that plays it. Albums and made lists keep their order; the rest
 shuffle. Deleting the station deletes that Plex playlist too.
@@ -54,12 +60,11 @@ shuffle. Deleting the station deletes that Plex playlist too.
 Each station picks its libraries, whether it shuffles or plays in order, and whether it resumes. This works well
 for audiobooks and DJ sets: one station per library, in order, with Resume on.
 
-Saved spots are forgotten when an album ends, or after the number of days set in **System details > Playback**
+Saved spots are forgotten when an album ends, or after the number of days set in **Settings > Playback**
 (60 by default). Turn that off there to keep them until the album ends.
 
-## The playlist
-In **Track details**, tap **Playlist** to see the songs coming up and jump to any of them. Tap the arrow next to
-it to shuffle again.
+## The queue
+Tap **Queue** on Home or Now Playing to see the songs coming up and jump to any of them.
 
 ## Station entries
 Stations are kept in `~/Homewave/stations.json`. Each station is a list of entries:

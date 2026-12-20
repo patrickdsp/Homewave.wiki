@@ -69,7 +69,7 @@ Incoming ports on the server:
 The AES67 stream itself only goes out (multicast, UDP 5004), so it needs no open port.
 
 Bluetooth needs no network ports. If UFW is enabled, setup offers to open them for your local network;
-`homewave-setup ports` does it again at any time, and **System details > Maintenance > Check ports** shows which are
+`homewave-setup ports` does it again at any time, and **Settings > Maintenance > Check ports** shows which are
 open. By hand, with
 `<local-network>` replaced by your own:
 

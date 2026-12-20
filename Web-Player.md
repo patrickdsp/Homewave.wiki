@@ -3,40 +3,59 @@
 Open the address setup showed you, for example `http://<server-address>:7682`, in any browser at home. Phones
 work too; see [Phones and the Lock Screen](Phones-and-the-Lock-Screen).
 
-The player is laid out from top to bottom: the song playing, the controls, the speakers and System details,
-search and browsing, and the stations. Hover over anything to see what it does.
+Home, Search, Stations and Settings each have a page, with the menu at the top. Under the menu a bar shows what plays,
+on every page. Hover over anything to see what it does.
 
-## The song playing
-- **Artwork:** tap it to see it large. Tap again to close. The page's background takes its colours from it.
-- **Artist, title and album**, with the album artist when it differs, the record label and the year.
-  Compilations are marked.
-- **Track details:** tap to show or hide:
-  - Genre, styles and moods: tap one to start a radio of it.
-  - Track number, comment, and the file's format, sample rate, loudness and library.
-  - **Playlist:** tap to see what's coming up and jump to any song. Tap the arrow next to the name to shuffle
-    again. Anything that isn't a station already (a mix, an album, an artist, a genre) can be kept with
-    **Save as station**.
-- **Previous and Next up:** the songs before and after this one. Tap either to go there.
-- **Seek bar:** shows the song's waveform. Tap or drag to move through the song.
+## The play bar
+- **Tap it** to open [Now Playing](#now-playing).
+- **The blue line** shows where the song is. Click or drag it to move through the song.
+- Previous, play or pause, next, and the speaker with its volume. On a phone: play or pause, and next.
+
+## Home
+Under the play bar:
+- **Queue, Lyrics, Details, Night:** the same as on Now Playing. The first three open and close below.
+- **DJ, Similar albums, Similar songs:** these change what plays. See [Controls](#controls).
+
+Then:
+- **Your stations:** the ones you used last. **All stations** opens the Stations page.
+- **Continue listening:** stations with Resume on, and podcast episodes you started. The × takes one off the list and
+  keeps its place.
+- **Recently played:** the last songs. Tap one to play it next.
+
+Swipe the last two rows, or use their arrows with a mouse.
+
+## Now Playing
+Tap the play bar to open it. Tap anywhere on its top to close it.
+- **Artwork:** tap it to see it large. Tap again to close. The page's background takes its colours from it. A song
+  without a cover shows its own sound as a moving wave, flat when paused.
+- **Title, artist and album**, with the year, genre, label, your rating and the heart.
+- **Waveform:** tap or drag to move through the song.
+- **Queue:** the songs coming up. Tap one to jump to it. What isn't a station already (a mix, an album, an artist, a
+  genre) can be kept with **Save as station**.
+- **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
+- **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, and the file's
+  format, sample rate, loudness and library.
+
+A song that can't be played is skipped, and the page says which one and why.
 
 ## Controls
 | button | tap | hold |
 |---|---|---|
 | Shuffle | shuffle on or off (off for stations that play in order) | |
-| Scrub back | 10 seconds back | rewind |
+| Scrub back (podcasts) | 10 seconds back | rewind |
 | Previous | previous song | rewind |
 | Play/Pause | pause or play | |
 | Next | next song | fast forward |
-| Scrub forward | 10 seconds forward | fast forward |
+| Scrub forward (podcasts) | 10 seconds forward | fast forward |
 | Repeat | repeat this song | |
 
-- **Volume:** minus and plus.
-- **Stars:** your rating, 0 to 5 with half stars, saved in Plex. The critic rating shows when Plex has one.
+- **Volume:** the slider, or minus and plus.
+- **Stars:** your rating, 0 to 5 with half stars, saved in Plex. **Details** shows the critic rating when Plex has one.
 - **Heart:** 5 stars in one tap. Tap it again to put back the rating the song had before.
 - **Similar albums:** a new radio from albums like this one.
 - **Similar songs:** a new radio of up to 300 songs that sound like this one, shuffled.
 - **Guest DJ:** picks songs to play between the station's songs, like Plexamp's DJs. Pick one from the list,
-  or Off. The songs it adds are marked **DJ** in the playlist.
+  or Off. The songs it adds are marked **DJ** in the queue.
 
   | DJ | after a song, adds |
   |---|---|
@@ -49,7 +68,6 @@ search and browsing, and the stations. Hover over anything to see what it does.
 
   Stretch, Freeze and Gemini, Similar songs, Similar albums and the Sonic Adventure use Plex's sonic analysis,
   which needs Plex Pass. See [Plex Pass](Home#plex-pass).
-- **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
 - **Night:** turns [night mode](Schedule-and-Night-Mode) on or off now.
 
 Grey means off, blue means on.
@@ -57,13 +75,14 @@ Grey means off, blue means on.
 ## Where it plays
 - **Browser button:** plays the radio in the browser you are using. Tap it again to send it back to the speaker.
 - **Speaker buttons:** one per speaker. Tap one to play there. Blue shows where it plays. The order is set by
-  dragging in **System details > Speakers**. A group of AirPlay 2 speakers has one button for all of them.
+  dragging in **Settings > Speakers**. A group of AirPlay 2 speakers has one button for all of them.
 - **Radio:** turns the radio on or off.
 
-## System details
-Tap **System details** to show or hide it. At the top it shows the speaker in use (a red broken chain when it is
+## Settings
+At the top it shows the speaker in use (a red broken chain when it is
 not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
 
+- **Audio Sources:** Plex and podcasts, and what each can do.
 - **Schedule:** change stations or switch off at set times. See [Schedule and Night Mode](Schedule-and-Night-Mode).
 - **Playback:**
   - **Crossfade between songs:** on or off, and how many seconds (up to 12). Two players take turns, so one
@@ -89,14 +108,19 @@ not connected), the Bluetooth codec and signal, the player's CPU use and the dat
   - **Check ports:** shows whether the server's firewall lets in every port Homewave uses. **Details** shows the
     list.
   - **Colours:** Default or User. See [Colours](#colours).
+  - **Settings backup:** **Back up** downloads a file with your stations, groups, schedule, playback, speakers,
+    podcasts and colours. **Restore** shows what is in a file before it changes anything, and **Undo** takes the last
+    restore back. Passwords and the Plex sign-in are never in the file, nor are podcast addresses that hold a personal
+    key.
 - **Light, Dark, Auto:** the look on this device. Auto follows the device's own setting.
 - The version at the bottom links to the website.
 
 Off and On save at once; a number saves when you press Enter or leave the box.
 
 ## Search and browse
-- **Search:** pick **Artist**, **Album** or **Song**, then type at least two letters. Results are grouped by
-  library. Tap a result to play it.
+- **Search:** type at least two letters. **All** finds artists, albums, songs and the podcasts you follow at once, or
+  pick one of them. Results are grouped by library. Tap a result to play it. The × clears the box.
+- **Podcasts:** press Enter or tap **Find** to look for new ones. See [Podcasts](Podcasts).
 - **Mix builder:** tap **+ Mix** next to artists and albums, then **Play mix**: only these, or with similar
   artists. **Clear** starts over.
 - **Sonic Adventure:** tap **+ Adventure** next to two songs, a start and an end, then **Play adventure**: a path
@@ -108,8 +132,8 @@ Off and On save at once; a number saves when you press Enter or leave the box.
 Only one of Genres, Styles, Moods and the libraries is open at a time.
 
 ## Stations
-The three groups are named **Playlists**, **Decades** and **Stations** to start with. Click a group's name to
-rename it. The arrow next to the first group's name folds all the stations away (kept on each device).
+Stations are sorted into groups. Click a group's name to rename or remove it, and tap its arrow to fold it away (kept on
+each device). **+ New group** adds one.
 
 Tap a station to play it. Tap its pencil to edit it: its name, what it includes, its libraries, order and
 resume, and its **Group**. See [Stations and Playlists](Stations-and-Playlists).

@@ -22,9 +22,9 @@ Home Assistant finds Homewave on the network by itself: it shows under **Setting
 **Add**.
 
 If it doesn't show, choose **Add integration > Homewave** and enter the address and port from the web player's
-**System details > Connections > Home Assistant** row.
+**Settings > Connections > Home Assistant** row.
 
-Homewave announces itself only while **Home Assistant** is **On** in **System details > Connections**. Home
+Homewave announces itself only while **Home Assistant** is **On** in **Settings > Connections**. Home
 Assistant on another network (VLAN) needs mDNS forwarded by your router, or the address entered by hand.
 
 ## Apple Home

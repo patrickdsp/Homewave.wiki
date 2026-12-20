@@ -1,7 +1,7 @@
 # Terminal Player
 
-The `homewave` command shows the radio in a terminal, for example over SSH, with the same layout as the web
-player. It works with the keyboard, and with the mouse in terminals that support it.
+The `homewave` command shows the radio in a terminal, for example over SSH, with the same pages as the web
+player: Home, Search, Stations and Settings. It works with the keyboard, and with the mouse in terminals that support it.
 
 ```bash
 homewave
@@ -22,16 +22,21 @@ Every key is also listed at the bottom of the screen.
 | B | similar albums |
 | M | similar songs |
 | G | Guest DJ: the next one, then Off |
+| Q | queue |
 | L | lyrics |
+| D | details |
 | N | night mode |
 | O | radio on or off |
 | C | next speaker |
-| I | system details |
+| H | Home |
+| / | search |
+| T | Stations |
+| I | Settings |
 | a number | play that station |
 | mouse wheel, Page Up / Page Down | scroll |
 | X | exit |
 
-System details in the terminal also switches **Crossfade between songs**, **Count as played** and **Forget
+Settings in the terminal also switches **Crossfade between songs**, **Count as played** and **Forget
 resume spots** on or off. Their numbers are set on the web player.
 
 The station groups use the names given on the web player, and the colours follow the web player's dark look:
