@@ -39,7 +39,7 @@ Every key is also listed at the bottom of the screen.
 Text pasted into the screen by accident is ignored, so a command meant for the shell can't press these keys. The search
 box takes pasted text.
 
-The Search page lists the internet radio stations and podcasts you follow.
+The internet radio stations and podcasts you follow are on the Search page and at the bottom of the Stations page.
 
 Settings in the terminal also switches **Crossfade between songs**, **Count as played** and **Forget
 resume spots** on or off. Their numbers are set on the web player.

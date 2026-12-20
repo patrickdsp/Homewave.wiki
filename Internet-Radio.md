@@ -4,8 +4,8 @@
   genre, or pick a country or genre. The genres are those the stations of that
   country give, such as MPB for Brazil. For many countries you can pick a state or province too. For a city, pick the
   country and type its name.
-- The play button plays a station straight away. **Follow** keeps it in the **Internet radio** area of the Search page, and
-  **Add** puts it in your stations. Tap a followed station to play it, or its × to stop following it.
+- The play button plays a station straight away. **Follow** keeps it in the **Internet radio** area of the Search page and
+  at the bottom of the Stations page, and **Add** puts it in your stations. Tap a followed station to play it, or its × to stop following it.
 - Stations are looked up in the free directory [Radio Browser](https://www.radio-browser.info), which gets the words you
   search for, but only when you press Enter, tap **Find** or pick a country or genre.
 - An added station is a station like any other: it has a group (**Internet Radio** to start with), and works in the

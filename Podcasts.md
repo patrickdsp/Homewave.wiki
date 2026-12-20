@@ -10,7 +10,7 @@ Names are looked up in Apple's podcast directory, which gets the words you searc
 tap **Find**. The feeds, pictures and episodes of podcasts you follow come from their own servers.
 
 ## Play
-Tap a podcast you follow to see its episodes, and tap one to play it.
+The podcasts you follow show on the Search page and at the bottom of the Stations page. Tap one to see its episodes, and tap one to play it.
 - Every episode keeps its place. Started ones show on Home under **Continue listening**.
 - One heard to the end counts as played. **Mark played** does the same by hand.
 - The next in the list follows by itself: newest first, or from the start for a serial.

@@ -1,7 +1,8 @@
 # Stations and Playlists
 
 ## Stations
-Setup builds stations from the genres and styles in your libraries. Tap a station to play it.
+Setup builds stations from the genres and styles in your libraries. Tap a station to play it. The
+[internet radio stations](Internet-Radio) and [podcasts](Podcasts) you follow are at the bottom of the page.
 
 ### Making or editing a station
 Tap **+ New station**, or the pencil on a station:
