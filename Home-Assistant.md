@@ -34,6 +34,9 @@ play/pause, stations as inputs, and volume in the Remote. Give it its own bridge
 Homewave media player in it.
 
 ## PIN lock
-With a [PIN](Web-Player#pin-lock) set in Homewave, what is **Locked** there does not work from Home Assistant, at first
-picking a speaker and the Favourite button. The integration has no field for the PIN yet: leave open what you use from
-Home Assistant, in **Settings > Security**.
+With a [PIN](Web-Player#pin-lock) set in Homewave, Home Assistant needs it too for what is **Locked** there. At first that
+is picking a speaker and the Favourite button. You need version 1.3.0 of the integration: open **Settings > Devices &
+services > Homewave**, press the gear and enter the PIN.
+
+When you change the PIN in Homewave, enter the new one here as well. With an older version, leave open what you use from
+Home Assistant.

@@ -165,7 +165,7 @@ always open, and Security itself is always locked. Tap something locked and it a
   page locks them all.
 - After five wrong tries there is a wait, longer each time.
 - The terminal version needs no PIN: who can log in to the server could take it away anyway.
-- Home Assistant cannot use what is locked: see [Home Assistant](Home-Assistant#pin-lock).
+- Home Assistant needs the PIN for what is locked: see [Home Assistant](Home-Assistant#pin-lock).
 
 **Forgot it?** Log in to the server, open Homewave there and set a new PIN or turn it off under **Settings**. Or take the `"pin"`
 line out of `~/Homewave/config.json`. The PIN itself is not stored, only a hash of it, and it is not in a settings backup.
