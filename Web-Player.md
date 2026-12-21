@@ -8,9 +8,10 @@ Hover over anything to see what it does.
 
 ## The play bar
 What plays shows in a bar at the bottom of every page.
-- **Tap it** to open the [player](#the-player).
+- **Tap the ^, the artwork or the title** to open the [player](#the-player).
 - **The blue line** shows where the song is. Click or drag it to move through the song.
-- Previous, play or pause, next, the queue, and the [speaker button](#the-speaker-button). On a phone: play or pause, and next.
+- Previous, play or pause, next, the queue, and the [speaker button](#the-speaker-button). On a phone: the speaker button,
+  play or pause, and next.
 
 ## Home
 - **Recent stations:** the last ones you used, up to 12, the one playing first. Each has its own [picture](Stations-and-Playlists#pictures).
@@ -22,9 +23,9 @@ What plays shows in a bar at the bottom of every page.
 Swipe the rows, or use their arrows with a mouse.
 
 ## The player
-Tap the play bar to open it. Tap anywhere on its top to close it.
+Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
 - **Artwork:** tap it to see it large. Tap again to close. The page's background takes its colours from it. A song
-  without a cover shows its own sound as a moving wave, flat when paused.
+  without a cover shows its own sound as a moving wave, and the Homewave logo when paused or silent.
 - **Title, artist and album**, with the year, genre, label, your rating and the heart.
 - **Waveform:** tap or drag to move through the song.
 - **Queue:** the songs coming up. Tap one to jump to it. What isn't a station already (a mix, an album, an artist, a
@@ -72,7 +73,8 @@ A song that can't be played is skipped, and the page says which one and why.
 Grey means off, blue means on.
 
 ## The speaker button
-It shows the speaker in use, in the player and (on a computer) in the play bar. It opens one panel:
+It is in the player and in the play bar, so on every page. On a computer or tablet the one in the bar shows the speaker in
+use and the volume; on a phone it is an icon. It opens one panel:
 - **Volume:** the slider, or minus and plus.
 - **Your speakers:** tap one to play there. The order is set by dragging in **Settings > Speakers**. A group of AirPlay 2
   speakers is one row.

@@ -73,5 +73,5 @@ your amplifier or DAC clicks or mutes when the rate changes; songs are then conv
 the rates the output supports, read from its hardware the first time it is idle.
 
 ## Playing in a browser
-**This browser**, under the player's speaker button, plays the radio in the browser you are using, as the speaker.
+**This browser**, under the speaker button, plays the radio in the browser you are using, as the speaker.
 Pick a speaker there to send the sound back.

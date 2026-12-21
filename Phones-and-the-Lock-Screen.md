@@ -8,7 +8,7 @@ The player also answers on `https` at the same address. The browser warns that t
 because the certificate is Homewave's own. Choose to visit the site anyway. Both addresses work the same.
 
 ## Listening on the phone
-Tap the speaker button in the player, then **This browser**, to play the radio on the phone. Pick a speaker there to send
+Tap the speaker button, in the bar at the bottom or in the player, then **This browser**, to play the radio on the phone. Pick a speaker there to send
 the sound back to it.
 
 The stream to the phone is lossless, never re-encoded to a lossy format. On iPhone and iPad the page plays the
@@ -19,7 +19,10 @@ the phone.
 From version 1.3.10, the iPhone and iPad lock screen controls the radio while the phone listens:
 - **Play and Pause** pause and play the radio.
 - **Next and Back** change the song.
-- **Scrubbing** moves through the song. The time shows where the song is.
+- **Scrubbing** moves through the song. The time shows where the song is. It can take a few seconds to work after the
+  sound starts.
+
+Holding Next or Back does not fast forward or rewind: the phone does not pass that on to a web page. Scrub instead.
 
 The lock screen shows the song's title, artist and album.
 

@@ -20,6 +20,6 @@ Night mode gently cuts the bass on the speakers. Set it in **Settings > Schedule
 - **Night mode bass cut:** how many dB the bass is lowered, below a frequency in Hz. The default is -6 dB
   below 150 Hz. It saves by itself.
 
-**Night mode** under the player's speaker button turns night mode on or off at any time.
+**Night mode** under the speaker button turns night mode on or off at any time.
 
 Schedule and night mode changes made in `~/Homewave/config.json` are picked up by themselves.

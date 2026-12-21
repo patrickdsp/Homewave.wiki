@@ -51,6 +51,8 @@ anyway. The plain `http` address works the same.
 - The phone must be listening, with **This browser** picked under the speaker button. The lock screen controls the radio only while the
   phone plays it.
 - Close the Homewave page and open it again.
+- Only scrubbing does nothing? Download 2.4.0 again if you installed it before 16:17 (CET) on 21 December 2026: it was fixed
+  without a new version number.
 
 The radio's log shows what the phone does with the lock screen:
 
