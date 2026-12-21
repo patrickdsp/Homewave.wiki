@@ -8,8 +8,8 @@ The player also answers on `https` at the same address. The browser warns that t
 because the certificate is Homewave's own. Choose to visit the site anyway. Both addresses work the same.
 
 ## Listening on the phone
-Tap the browser button at the bottom of the player to play the radio on the phone. Tap it again, or a speaker
-button, to send the sound back to a speaker.
+Tap the speaker button in the player, then **This browser**, to play the radio on the phone. Pick a speaker there to send
+the sound back to it.
 
 The stream to the phone is lossless, never re-encoded to a lossy format. On iPhone and iPad the page plays the
 raw stream itself. The phone plays it at its own output rate, so a song at another sample rate is converted on

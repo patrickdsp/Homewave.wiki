@@ -74,7 +74,7 @@ Bluetooth needs no network ports, and Homewave uses IPv4 only, so it needs no IP
 If UFW is enabled, setup shows the networks this server is on and asks which ones to let in. Press Enter for your local
 network, or type others, such as a VLAN with speakers or a VPN, separated by commas. It adds only the rules that are
 missing; your other rules are never changed or removed. `homewave-setup ports` does it again at any time, and
-**Settings > Maintenance > Check ports** shows which ports those networks can reach.
+**Settings > Connections > Check ports** shows which ports those networks can reach.
 
 By hand, with `<local-network>` replaced by your own:
 
@@ -83,7 +83,7 @@ sudo ufw allow from <local-network> to any port 7682 proto tcp
 sudo ufw allow from <local-network> to any port 5353,6001:6002,319,320,9875,6011,6012 proto udp
 ```
 
-The web player has no login: anyone on the networks you let in can use it, so do not open it to the internet. Other
+The web player has no login: anyone on the networks you let in can use it, so do not open it to the internet. A [PIN](Web-Player#pin-lock) can lock the settings. Other
 websites open in a browser on your network cannot control it.
 
 ### Using a name of your own

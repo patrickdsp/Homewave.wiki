@@ -33,13 +33,13 @@ the connection".
 ## AES67 doesn't play
 - **Settings > Speakers** shows "No PTP master found": the network has no PTP master on domain 0, or the
   [ports](Installation#3-open-the-ports) 319 and 320 are closed.
-- The stream doesn't show on the receiver: check the ports in **Settings > Maintenance > Check ports**, and
+- The stream doesn't show on the receiver: check the ports in **Settings > Connections > Check ports**, and
   that the receiver is on
   the same network as the card shown in the tooltip next to the rate.
 - Gear on another network (VLAN) needs multicast and PTP routed to it by your network.
 
 ## No sound in the browser
-If the player says "The browser blocked the sound", tap the browser button again. Browsers only start sound
+If the player says "The browser blocked the sound", tap **This browser** again, under the speaker button. Browsers only start sound
 after a tap on the page.
 
 ## The https page shows a warning
@@ -48,7 +48,7 @@ anyway. The plain `http` address works the same.
 
 ## Lock screen controls do nothing
 - Update to version 1.3.10 or newer.
-- The phone must be listening, with the browser button on. The lock screen controls the radio only while the
+- The phone must be listening, with **This browser** picked under the speaker button. The lock screen controls the radio only while the
   phone plays it.
 - Close the Homewave page and open it again.
 

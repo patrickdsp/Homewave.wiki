@@ -5,7 +5,7 @@ Setup builds stations from the genres and styles in your libraries. Tap a statio
 [internet radio stations](Internet-Radio) and [podcasts](Podcasts) you follow are at the bottom of the page.
 
 ### Making or editing a station
-Tap **+ New station**, or the pencil on a station:
+Tap **+ New station**, or **Edit station** in a station's **⋯** menu:
 - **Name:** the station's name.
 - **Music:** **Plex**, [**Local Folders**](Folder-Stations), or both, mixed in one station.
 - **Genres, styles and moods:** what it plays, and what it leaves out. Choose **Include** or **Exclude**, search, and
@@ -50,7 +50,7 @@ Your changes stay when stations are updated from Plex.
 also work together with genres, styles and moods, to limit a station to those years.
 
 ## Plex playlists
-In **Settings > Connections > Playlist stations**, switch on **Station** to play a Plex playlist as a
+In **Settings > Audio Sources > Playlist stations**, switch on **Station** to play a Plex playlist as a
 station.
 
 ## Saving what plays as a station
@@ -66,8 +66,17 @@ for audiobooks and DJ sets: one station per library, in order, with Resume on.
 Saved spots are forgotten when an album ends, or after the number of days set in **Settings > Playback**
 (60 by default). Turn that off there to keep them until the album ends.
 
+## Pictures
+Homewave makes a collage of four covers for each station, from its own music. Right after an update it takes a few minutes
+to make them all. In the station editor, under **Picture**:
+- **Choose** picks a picture of your own. The middle of it is used, as a square.
+- **New collage** makes another one. After a picture of your own, **Use a collage** goes back.
+
+Internet radio stations show their logo. A [settings backup](Files-and-Settings) does not hold your own pictures: they are
+in `~/Homewave/art`.
+
 ## The queue
-Tap **Queue** on Home or Now Playing to see the songs coming up and jump to any of them.
+Tap **Queue** in the player to see the songs coming up and jump to any of them.
 
 ## Station entries
 Stations are kept in `~/Homewave/stations.json`. Each station is a list of entries:
@@ -85,6 +94,6 @@ Stations are kept in `~/Homewave/stations.json`. Each station is a list of entri
 | `rating:=4`, `rating:!=4`, `rating:>2`, `rating:<5` | rating is, is not, is greater than, is less than, in stars |
 | `playlist:<Plex playlist id>` | use a Plex playlist |
 | `source:podcasts~<podcast id>` | play this podcast's episodes between the songs |
-| `source:radio~<station id>` | play this internet radio station for a while between the songs |
+| `source:radio~<station id>` | play this internet radio station between the songs, until **Next** |
 | `folder:<folder id>` | play this folder and its subfolders; made in the station editor |
-| `live:<station id>` | play this internet radio station; made with **Add** on the Search page |
+| `live:<station id>` | play this internet radio station; made with **Follow** on the Search page |

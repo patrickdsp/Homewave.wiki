@@ -32,3 +32,8 @@ Assistant on another network (VLAN) needs mDNS forwarded by your router, or the 
 Home Assistant's HomeKit Bridge can pass Homewave on to Apple Home, where it shows as a receiver: on/off,
 play/pause, stations as inputs, and volume in the Remote. Give it its own bridge in accessory mode, with only the
 Homewave media player in it.
+
+## PIN lock
+With a [PIN](Web-Player#pin-lock) set in Homewave, what is **Locked** there does not work from Home Assistant, at first
+picking a speaker and the Favourite button. The integration has no field for the PIN yet: leave open what you use from
+Home Assistant, in **Settings > Security**.

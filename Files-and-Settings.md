@@ -9,13 +9,14 @@ Each user's settings are in `~/Homewave`:
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
-| `recent.json` | the last 60 songs played, for the Home page |
+| `art/` | the pictures you picked for stations |
+| `recent.json` | the last 60 songs, episodes and radio stations played, for the Home page |
 | `sources.json` | the podcasts you follow, and your internet radio stations |
 | `places.json` | how far each podcast episode was played |
 | `lists/` | saved lists with podcasts in them |
 | `backups/` | settings backups made in the terminal, and the copy **Undo** uses |
 | `secrets/` | sign-ins of other sources, if any. Keep this folder private |
-| `speakers.json` | the speakers, in the order of the speaker buttons |
+| `speakers.json` | the speakers, in the order the player shows them |
 | `token` | the Plex sign-in. Keep this file private |
 | `airplay2.conf` | AirPlay 2 settings, including saved speaker passwords. Keep it private |
 | `aes67.conf` | the AES67 stream, written by Homewave while AES67 is on |
@@ -32,8 +33,8 @@ The folder also holds generated track lists, years and playback positions, and a
 | `podcasts/` | the feeds of the podcasts you follow |
 | `line-rates.json` | the rates each line out supports |
 
-`config.json` is safe to edit by hand. Counting plays is set in **Settings > Connections**, crossfade and
-forgetting resume spots in **Settings > Playback**. Schedule and night mode changes are
+`config.json` is safe to edit by hand. Counting plays, crossfade and forgetting
+resume spots are set in **Settings > Playback**. Schedule and night mode changes are
 picked up by themselves. Other changes need a restart of the web player:
 
 ```bash
