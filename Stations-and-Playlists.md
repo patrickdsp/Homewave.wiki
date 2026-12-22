@@ -50,7 +50,7 @@ Your changes stay when stations are updated from Plex.
 also work together with genres, styles and moods, to limit a station to those years.
 
 ## Plex playlists
-In **Settings > Audio Sources > Playlist stations**, switch on **Station** to play a Plex playlist as a
+In **Settings > Audio Sources > Plex playlists as stations**, switch on **Station** to play a Plex playlist as a
 station.
 
 ## Saving what plays as a station

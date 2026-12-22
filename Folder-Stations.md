@@ -4,7 +4,7 @@ Homewave can play folders of music on the server, also when that music is not in
 friend's collection.
 
 ## Add your local folders
-In **Settings > Audio Sources > Local Folders**, pick a drive or mount of the server, then the folder. Add as many as you
+In **Settings > Audio Sources**, press **Folders** next to **Local Folders**, then **Add a folder**. Pick a drive or mount of the server, then the folder. Add as many as you
 like, on any drive. In a terminal, `homewave-setup folders` does the same and takes any path.
 
 The user that runs Homewave needs read access to the folders. Anyone who can open the web page can add or remove a music

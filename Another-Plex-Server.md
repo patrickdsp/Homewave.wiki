@@ -11,6 +11,9 @@ house, or one that is shared with you.
 Homewave reads the list of songs in the background, and again twice a day. **Audio Sources** shows the server, the account it is
 signed in with and how many songs it has.
 
+## Change its libraries
+Press **Libraries** next to the server in **Settings > Audio Sources**, tick the ones to use and press **Save**.
+
 ## Use it
 - Its libraries are in the menu at the side, with the server's name behind them.
 - Search and [voice control](Voice-Control) find its artists, albums and songs together with yours.

@@ -42,7 +42,8 @@ Setup asks about:
 - **Plex:** your server address and sign-in. If the Plex token can't be read from the server on this machine,
   setup shows a QR code and a link. Scan the code with your phone or open the link, sign in to Plex and approve
   access.
-- **Libraries:** which Plex music libraries to use. Each station can pick its own later.
+- **Libraries:** which Plex music libraries to use. You can change them later in **Settings > Audio Sources**, and each
+  station can pick its own.
 - **Stations:** created from the genres and styles in your libraries.
 - **Bluetooth speakers:** optional. You can add them later in the player.
 - **Web page:** the web player's network and port (7682 by default).

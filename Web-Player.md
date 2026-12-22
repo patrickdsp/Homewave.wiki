@@ -98,8 +98,10 @@ Each section shows on its right how it is set. At the top is the speaker in use 
 
 - **Audio Sources:** internet radio, local folders, Plex and podcasts, what each can do, and the Plex account in use.
   - **Connect another Plex server:** see [Another Plex Server](Another-Plex-Server).
-  - **Local Folders:** see [Local Folders](Folder-Stations).
-  - **Playlist stations:** turn a Plex playlist into a station. See [Stations and Playlists](Stations-and-Playlists).
+  - **Libraries**, next to Plex: which of its music libraries Homewave uses. Only libraries marked as music in Plex are
+    listed. [Another Plex server](Another-Plex-Server) has the same button.
+  - **Folders**, next to Local Folders: add or remove [local folders](Folder-Stations).
+  - **Plex playlists as stations:** turn a Plex playlist into a station. See [Stations and Playlists](Stations-and-Playlists).
 - **Speakers:** add, pair, rename, order, group, disconnect and remove speakers, and whether network speakers
   play through AirPlay or AES67. See [Speakers](Speakers) and [AES67](AES67).
 - **Playback:**
