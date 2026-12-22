@@ -4,7 +4,8 @@ Open the address setup showed you, for example `http://<server-address>:7682`, i
 work too; see [Phones and the Lock Screen](Phones-and-the-Lock-Screen).
 
 Home, Stations, Search and Settings each have a page. The menu is at the bottom of a phone and at the side on a computer.
-The one at the side also opens all stations, internet radio, podcasts, genres, styles, moods and each of your libraries.
+The one at the side also opens all stations, internet radio, podcasts, genres, styles, moods, each of your libraries and
+your [local folders](Folder-Stations).
 Hover over anything to see what it does.
 
 ## The play bar
@@ -13,6 +14,8 @@ What plays shows in a bar at the bottom of every page.
 - **On a computer or tablet:** shuffle, previous, play or pause, next, repeat, the Guest DJ, night mode, the song's waveform,
   your rating, the [speaker button](#the-speaker-button) and the volume. A narrower window shows fewer of them. Click or
   drag the waveform to move through the song. The **⋯** menu has details, queue, lyrics and more.
+- **Microphone:** hold it and say what you want, once [voice control](Voice-Control) is installed.
+- With the player open, the bar stays on a computer or tablet, and its arrow closes the player.
 - **On a phone:** the speaker button, play or pause, and next. The blue line shows where the song is.
 
 ## Home
@@ -41,6 +44,8 @@ Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
 - **DJ:** the [Guest DJs](#controls).
 - **Similar songs** and **Similar albums:** see [Controls](#controls).
 - **Speaker:** opens the [speaker panel](#the-speaker-button).
+
+Below the buttons are the previous song and the next one. Tap one to go there. Internet radio has neither.
 
 A song that can't be played is skipped, and the page says which one and why.
 
@@ -88,8 +93,12 @@ use and the volume; on a phone it is an icon. It opens one panel:
 - **Radio:** turns the radio on or off. Its icon is red when it is off.
 
 ## Settings
-At the top it shows the speaker in use (a red broken chain when it is not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
+Each section shows on its right how it is set. At the top is the speaker in use (a red broken chain when it is not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
 
+- **Audio Sources:** internet radio, local folders, Plex and podcasts, what each can do, and the Plex account in use.
+  - **Connect another Plex server:** see [Another Plex Server](Another-Plex-Server).
+  - **Local Folders:** see [Local Folders](Folder-Stations).
+  - **Playlist stations:** turn a Plex playlist into a station. See [Stations and Playlists](Stations-and-Playlists).
 - **Speakers:** add, pair, rename, order, group, disconnect and remove speakers, and whether network speakers
   play through AirPlay or AES67. See [Speakers](Speakers) and [AES67](AES67).
 - **Playback:**
@@ -103,9 +112,8 @@ At the top it shows the speaker in use (a red broken chain when it is not connec
   - Change stations or switch off at set times. See [Schedule and Night Mode](Schedule-and-Night-Mode).
   - **Night mode bass cut** and **Night mode from:** how much bass is lowered, and the times. See
     [Schedule and Night Mode](Schedule-and-Night-Mode).
-- **Audio Sources:** internet radio, local folders, Plex and podcasts, what each can do, and your
-  [music folders](Folder-Stations).
-  - **Playlist stations:** turn a Plex playlist into a station. See [Stations and Playlists](Stations-and-Playlists).
+- **Voice control:** install it, where answers are spoken, the button on a Bluetooth speaker, and the voice. See
+  [Voice Control](Voice-Control).
 - **Appearance:**
   - **Look:** Light, Dark or Auto, on this device. Auto follows the device's own setting.
   - **Colours:** Default or User. See [Colours](#colours).
@@ -121,6 +129,8 @@ At the top it shows the speaker in use (a red broken chain when it is not connec
   - **Update stations:** reads genres and styles from Plex and updates the stations you haven't edited.
   - **Rebuild caches:** reads years, updates stations and rebuilds every station's track list. It also runs by
     itself every day at 05:00.
+  - **Clear cache:** removes track lists, podcast pictures, spoken answers and temporary files. They are made again when they are
+    needed. Your stations, pictures, places and settings stay.
   - **Settings backup:** **Back up** downloads a file with your stations, groups, schedule, playback, speakers,
     podcasts, internet radio and colours. **Restore** shows what is in a file before it changes anything, and **Undo** takes the last
     restore back. Passwords and the Plex sign-in are never in the file, nor are podcast addresses that hold a personal
@@ -142,7 +152,9 @@ Off and On save at once; a number saves when you press Enter or leave the box.
 - **Libraries:** one button per library, with its own search. Open a letter, then an artist, then an album to see
   its songs. Tap **Play album** or any song. The play button next to an artist plays everything by them.
 
-Only one of Genres, Styles, Moods and the libraries is open at a time.
+- **Folders:** your [local folders](Folder-Stations), opened level by level.
+
+Only one of these is open at a time.
 
 ## Stations
 Stations are sorted into groups. Click a group's name to rename or remove it, and tap its arrow to fold it away (kept on

@@ -1,18 +1,23 @@
 # Local Folders
 
-Stations can play folders of music on the server, also when that music is not in Plex: DJ sets, old recordings, a
+Homewave can play folders of music on the server, also when that music is not in Plex: DJ sets, old recordings, a
 friend's collection.
 
-## Add your music folders
-In **Settings > Audio Sources > Music folders**, pick a drive or mount of the server, then the folder. Add as many as you
+## Add your local folders
+In **Settings > Audio Sources > Local Folders**, pick a drive or mount of the server, then the folder. Add as many as you
 like, on any drive. In a terminal, `homewave-setup folders` does the same and takes any path.
 
 The user that runs Homewave needs read access to the folders. Anyone who can open the web page can add or remove a music
 folder, and sees the names of the folders on the drives. Removing one leaves the music itself alone.
 
+## Look through them
+Each folder you added is under **Folders** in the menu at the side, and on the Search page of a phone. Open it level by level,
+search in it, or play any folder with **Play folder** or **Shuffle**. Homewave reads the songs Plex does not have in the
+background; from then on search and [voice control](Voice-Control) find them too.
+
 ## Play them in a station
 Turn on **Local Folders** under **Music** when you make or edit a station. **Choose folders** opens a browser where you
-tick one folder or more. What is in their subfolders plays too, and files you add later play the next time the station
+tick one folder or more, or the whole folder you added. What is in their subfolders plays too, and files you add later play the next time the station
 starts.
 
 - **With Plex on as well**, songs from both are mixed, and a song that is in both plays once. The genres, years, ratings

@@ -9,6 +9,8 @@
 **Using Homewave**
 - [Stations and Playlists](Stations-and-Playlists)
 - [Local Folders](Folder-Stations)
+- [Another Plex Server](Another-Plex-Server)
+- [Voice Control](Voice-Control)
 - [Podcasts](Podcasts)
 - [Internet radio](Internet-Radio)
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen)

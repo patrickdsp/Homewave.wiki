@@ -14,6 +14,8 @@ Run these as the user who runs the radio, without `sudo`.
 | `homewave-setup folders` | adds or removes [music folders](Folder-Stations) |
 | `homewave-setup schedule` | changes the [schedule](Schedule-and-Night-Mode) |
 | `homewave-setup night` | changes [night mode](Schedule-and-Night-Mode) |
+| `homewave-setup voice` | installs or removes [voice control](Voice-Control) |
+| `homewave-setup servers` | connects or disconnects [another Plex server](Another-Plex-Server) |
 | `homewave-setup signin` | signs in to Plex again (shows the QR code) |
 | `homewave-recache` | rebuilds years, stations and all station track lists |
 | `homewave-stations` | lists the stations |

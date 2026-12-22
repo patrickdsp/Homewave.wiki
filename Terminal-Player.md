@@ -43,7 +43,8 @@ box takes pasted text.
 
 The internet radio stations and podcasts you follow are on the Search page and at the bottom of the Stations page.
 
-Settings in the terminal also switches **Crossfade between songs**, **Count as played** and **Forget
+Settings has the same sections as the web player, in the same order. It installs [voice control](Voice-Control), connects
+[another Plex server](Another-Plex-Server) and adds local folders. It also switches **Crossfade between songs**, **Count as played** and **Forget
 resume spots** on or off. Their numbers are set on the web player.
 
 The station groups use the names given on the web player, and the colours follow the web player's dark look:

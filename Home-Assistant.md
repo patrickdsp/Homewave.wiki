@@ -9,6 +9,9 @@ one device:
 - **Buttons:** Favourite, Similar albums and Similar songs. Similar songs needs Homewave 2.0.1 or newer.
   They work while a song from Plex plays.
 
+With Homewave 2.5 and version 1.4.0 of the integration, Home Assistant also shows why something could not be done, such as a
+speaker that is off.
+
 Use them in dashboards and automations, for example to start a station on a speaker in the morning.
 
 ## Install
@@ -35,7 +38,7 @@ Homewave media player in it.
 
 ## PIN lock
 With a [PIN](Web-Player#pin-lock) set in Homewave, Home Assistant needs it too for what is **Locked** there. At first that
-is picking a speaker and the Favourite button. You need version 1.3.0 of the integration: open **Settings > Devices &
+is picking a speaker and the Favourite button. You need version 1.3.0 or newer of the integration: open **Settings > Devices &
 services > Homewave**, press the gear and enter the PIN.
 
 When you change the PIN in Homewave, enter the new one here as well. With an older version, leave open what you use from

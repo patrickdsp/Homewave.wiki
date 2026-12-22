@@ -15,7 +15,8 @@ Each user's settings are in `~/Homewave`:
 | `places.json` | how far each podcast episode was played |
 | `lists/` | saved lists with podcasts in them |
 | `backups/` | settings backups made in the terminal, and the copy **Undo** uses |
-| `secrets/` | sign-ins of other sources, if any. Keep this folder private |
+| `secrets/` | sign-ins of other Plex servers, if any. Keep this folder private |
+| `voice/` | the parts of [voice control](Voice-Control), its voices and its speech model, when installed |
 | `speakers.json` | the speakers, in the order the player shows them |
 | `token` | the Plex sign-in. Keep this file private |
 | `airplay2.conf` | AirPlay 2 settings, including saved speaker passwords. Keep it private |
@@ -31,9 +32,12 @@ The folder also holds generated track lists, years and playback positions, and a
 | `library.json` | every song in your music libraries, for song search, rebuilt every six hours |
 | `folders.json`, `folder-gain.json` | titles and loudness of the songs in local folders |
 | `podcasts/` | the feeds of the podcasts you follow |
+| `remote-….json` | the songs of [another Plex server](Another-Plex-Server) |
+| `voice/` | spoken answers made before, so they are quick |
 | `line-rates.json` | the rates each line out supports |
 
-`config.json` is safe to edit by hand. Counting plays, crossfade and forgetting
+`config.json` is safe to edit by hand. Everything in `cache` can be removed with **Clear cache** in **Settings > Maintenance**, which
+keeps what cannot be made again quickly. Counting plays, crossfade and forgetting
 resume spots are set in **Settings > Playback**. Schedule and night mode changes are
 picked up by themselves. Other changes need a restart of the web player:
 

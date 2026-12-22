@@ -16,8 +16,10 @@ the [website](https://patrickdsp.github.io/Homewave/).
 - [Installation](Installation): install, set up, update and uninstall
 - [Web Player](Web-Player): every button and section of the player
 - [Stations and Playlists](Stations-and-Playlists): stations, what they mix, decades, Plex playlists, libraries and resume
+- [Voice Control](Voice-Control): say what you want to hear, also with the button on a Bluetooth speaker
 - [Podcasts](Podcasts): find, follow and play podcasts, and mix them with your music
 - [Local Folders](Folder-Stations): music on the server that is not in Plex
+- [Another Plex Server](Another-Plex-Server): play from a Plex server somewhere else
 - [Internet radio](Internet-Radio): live stations from all over the world
 - [Speakers](Speakers): Bluetooth and AirPlay 2 speakers, and the server's line out
 - [AES67](AES67): a stream for AES67 and RAVENNA gear
@@ -46,7 +48,9 @@ Lyrics from Plex's online service need Plex Pass; lyric files (`.lrc`) next to y
 ## Good to know
 - Homewave plays to one speaker, or one group of AirPlay 2 speakers in sync, at a time.
 - The stream to a browser is lossless: never re-encoded to a lossy format.
-- Homewave talks to your Plex server and your speakers. Signing in at setup is the one time it talks to plex.tv.
+- Homewave talks to your Plex server and your speakers. It talks to plex.tv to sign in, to show your account's
+  name in Settings, and to find [another Plex server](Another-Plex-Server) you connect. [Voice control](Voice-Control) works on your server;
+  only installing it downloads its parts, from pypi.org and huggingface.co.
   Outside services are used only for [podcasts](Podcasts) and [internet radio](Internet-Radio): searching for a podcast
   asks Apple's podcast directory, and the feeds, pictures and episodes of those you follow come from their own servers.
   Searching for a radio station asks radio-browser.info, which sees the words and your server's internet address. A
