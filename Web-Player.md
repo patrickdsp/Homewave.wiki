@@ -130,7 +130,7 @@ Each section shows on its right how it is set. At the top is the speaker in use 
   - **Restart radio:** stops and starts the radio, keeping your place.
   - **Restart web page:** restarts the web player.
   - **Update stations:** reads genres and styles from Plex and updates the stations you haven't edited.
-  - **Rebuild caches:** reads years, updates stations and rebuilds every station's track list. It also runs by
+  - **Rebuild caches:** updates stations and rebuilds every station's track list. It also runs by
     itself every day at 05:00.
   - **Clear cache:** removes track lists, podcast pictures, spoken answers and temporary files. They are made again when they are
     needed. Your stations, pictures, places and settings stay.

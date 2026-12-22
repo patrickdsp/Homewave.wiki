@@ -17,7 +17,7 @@ Run these as the user who runs the radio, without `sudo`.
 | `homewave-setup voice` | installs or removes [voice control](Voice-Control) |
 | `homewave-setup servers` | connects or disconnects [another Plex server](Another-Plex-Server) |
 | `homewave-setup signin` | signs in to Plex again (shows the QR code) |
-| `homewave-recache` | rebuilds years, stations and all station track lists |
+| `homewave-recache` | rebuilds stations and all station track lists |
 | `homewave-stations` | lists the stations |
 | `homewave-report` | one report of the radio's state and recent logs, to paste when asking for help. Passwords and pairing keys are left out |
 | `homewave-report 60` | the same, covering the last 60 minutes |
