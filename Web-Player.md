@@ -106,7 +106,8 @@ Each section shows on its right how it is set. At the top is the speaker in use 
   play through AirPlay or AES67. See [Speakers](Speakers) and [AES67](AES67).
 - **Playback:**
   - **Crossfade between songs:** on or off, and how many seconds (up to 12). Two players take turns, so one
-    song flows into the next. Songs of one album stay gapless.
+    song flows into the next. Audiobooks and spoken shows stay out. The speaker
+    pop-up has the same switch.
   - **Forget resume spots after:** on or off, and how many days a saved spot in an album is kept (60 by
     default). When off, spots are kept until the album ends.
   - **Count as played after:** on or off, and how much of a song plays before it counts in Plex (5% by
