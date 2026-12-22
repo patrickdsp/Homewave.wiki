@@ -86,10 +86,13 @@ sudo ufw allow from <local-network> to any port 5353,6001:6002,319,320,9875,6011
 The web player has no login: anyone on the networks you let in can use it, so do not open it to the internet. A [PIN](Web-Player#pin-lock) can lock the settings. Other
 websites open in a browser on your network cannot control it.
 
-### Using a name of your own
+### Other names
 Over plain `http`, the player answers to addresses and to names on a home network (`plex`, `plex.local`, `plex.lan`). If
 you reach it by a name of your own, for example through a reverse proxy, add that name to `web` in
 `~/Homewave/config.json`: `"names": ["radio.example.com"]`. Over `https` any name works.
+
+An address it doesn't know gets **Homewave does not know this address**. This keeps other websites from reaching your
+player by pointing their own name at your server.
 
 ## Updating
 Download the newer package of the same kind and install it the same way:

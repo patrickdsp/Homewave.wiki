@@ -4,23 +4,28 @@ Open the address setup showed you, for example `http://<server-address>:7682`, i
 work too; see [Phones and the Lock Screen](Phones-and-the-Lock-Screen).
 
 Home, Stations, Search and Settings each have a page. The menu is at the bottom of a phone and at the side on a computer.
+The one at the side also opens all stations, internet radio, podcasts, genres, styles, moods and each of your libraries.
 Hover over anything to see what it does.
 
 ## The play bar
 What plays shows in a bar at the bottom of every page.
 - **Tap the ^, the artwork or the title** to open the [player](#the-player).
-- **The blue line** shows where the song is. Click or drag it to move through the song.
-- Previous, play or pause, next, the queue, and the [speaker button](#the-speaker-button). On a phone: the speaker button,
-  play or pause, and next.
+- **On a computer or tablet:** shuffle, previous, play or pause, next, repeat, the Guest DJ, night mode, the song's waveform,
+  your rating, the [speaker button](#the-speaker-button) and the volume. A narrower window shows fewer of them. Click or
+  drag the waveform to move through the song. The **⋯** menu has details, queue, lyrics and more.
+- **On a phone:** the speaker button, play or pause, and next. The blue line shows where the song is.
 
 ## Home
 - **Recent stations:** the last ones you used, up to 12, the one playing first. Each has its own [picture](Stations-and-Playlists#pictures).
 - **Continue listening:** stations with Resume on, and podcast episodes you started. The × takes one off the list and
   keeps its place.
-- **Recently played:** the last songs, podcast episodes and internet radio stations. A song you tap plays next; an episode or
+- **Mixes for you:** mixes around artists you play.
+- **More like …:** albums that sound like one you played.
+- **New to you:** albums you have never played.
+- **History:** the last songs, podcast episodes and internet radio stations. A song you tap plays next; an episode or
   a radio station starts right away.
 
-Swipe the rows, or use their arrows with a mouse.
+Swipe the rows, or drag them with a mouse.
 
 ## The player
 Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
@@ -28,14 +33,14 @@ Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
   without a cover shows its own sound as a moving wave, and the Homewave logo when paused or silent.
 - **Title, artist and album**, with the year, genre, label, your rating and the heart.
 - **Waveform:** tap or drag to move through the song.
+- **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, and the file's
+  format, sample rate, loudness and library. For internet radio and podcasts, a link to their website when they have one.
 - **Queue:** the songs coming up. Tap one to jump to it. What isn't a station already (a mix, an album, an artist, a
   genre) can be kept with **Save as station**.
 - **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
-- **Speaker:** opens the [speaker panel](#the-speaker-button).
 - **DJ:** the [Guest DJs](#controls).
-- **Similar albums** and **Similar songs:** see [Controls](#controls).
-- **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, and the file's
-  format, sample rate, loudness and library. For internet radio and podcasts, a link to their website when they have one.
+- **Similar songs** and **Similar albums:** see [Controls](#controls).
+- **Speaker:** opens the [speaker panel](#the-speaker-button).
 
 A song that can't be played is skipped, and the page says which one and why.
 
