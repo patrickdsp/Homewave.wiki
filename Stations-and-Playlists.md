@@ -8,9 +8,10 @@ Setup builds stations from the genres and styles in your libraries. Tap a statio
 Tap **+ New station**, or **Edit station** in a station's **⋯** menu:
 - **Name:** the station's name.
 - **Music:** **Plex**, [**Local Folders**](Folder-Stations), or both, mixed in one station.
-- **Genres, styles and moods:** what it plays, and what it leaves out. Choose **Include** or **Exclude**, search, and
+- **Genres, styles, moods, artists and albums:** what it plays, and what it leaves out. Choose **Include** or **Exclude**, search, and
   tap a name to add it. In the list, **+** is included and **−** excluded: tap a name to switch it, or its × to take
-  it out. A mood counts when the track, its album or its artist has it.
+  it out. A mood counts when the track, its album or its artist has it. An artist brings their songs on
+  compilations along.
 - **Years:** optional rules, like Plex's smart playlists: **Year** is, is not, is greater than, is less than,
   or is between two years. **+ Add a year rule** adds one.
 - **Rating:** optional rules: **Track rating** is, is not, is greater than or is less than a number of stars.
@@ -89,6 +90,9 @@ Stations are kept in `~/Homewave/stations.json`. Each station is a list of entri
 | `-style:Name` | exclude a style |
 | `mood:Name` | include a mood (of the track, its album or its artist) |
 | `-mood:Name` | exclude a mood |
+| `artist:Name` | include an artist, with their songs on albums of others, such as compilations |
+| `album:Title~Artist` | include an album |
+| `-artist:Name`, `-album:Title~Artist` | exclude an artist or an album |
 | `years:1970-1979` | year is between 1970 and 1979 |
 | `year:=1975`, `year:!=1975`, `year:>1975`, `year:<1975` | year is, is not, is greater than, is less than |
 | `rating:=4`, `rating:!=4`, `rating:>2`, `rating:<5` | rating is, is not, is greater than, is less than, in stars |
