@@ -45,7 +45,8 @@ Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
 - **Similar songs** and **Similar albums:** see [Controls](#controls).
 - **Speaker:** opens the [speaker panel](#the-speaker-button).
 
-Below the buttons are the previous song and the next one. Tap one to go there. Internet radio has neither.
+Below the buttons are the previous song and the next one. Tap one to go there. While internet radio plays, the
+stations you follow are there instead.
 
 A song that can't be played is skipped, and the page says which one and why.
 

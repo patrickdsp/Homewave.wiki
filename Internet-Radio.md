@@ -13,13 +13,21 @@
 - Stations added with **Add** before 2.4.0 are now followed. They keep their times in the schedule.
 - The player shows a red **Live** marker and no waveform, with the artist and song for stations that send them. Tap the
   artist to play what you have of them.
-- The player shows only the buttons that do something here. Next and back on your speaker, on the lock screen or by voice go
-  to the other stations you follow.
+- **Previous** and **Next** go through the stations you follow, by name; so do the buttons on your speaker and the lock
+  screen, and your voice. **Your stations** in the player shows them in the same order: tap one to switch.
+- The player shows the station's country, sound quality, genre and website under its name.
 - Stop, and play again: you hear what is on air then.
 - A station that drops is opened again by itself. Loud stations are turned down to the level of your music; this is
   measured once, so the first time can be louder.
 - **Details** links to the station's website when it has one.
 - Live radio has nothing to wind through, rate or repeat, so Guest DJ, similar music and Lyrics are off while it plays.
+
+## Sort by
+- **In Search:** by popularity, name or sound quality. Popularity is how often a station was listened to in the last day,
+  which each result shows. By name and by sound quality, the 500 most popular matches are sorted.
+- **The stations you follow:** by name, recently played, popularity or country. The menu is at the top of the
+  **Internet radio** area, and the choice is the same on every device and in the terminal.
+- The arrow next to the menu turns the order round.
 
 ## Between your songs
 In the station editor, under **Internet radio**, pick stations you follow. They play between the songs:
