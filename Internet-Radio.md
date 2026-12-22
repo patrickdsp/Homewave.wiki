@@ -13,7 +13,9 @@
 - Stations added with **Add** before 2.4.0 are now followed. They keep their times in the schedule.
 - The player shows a red **Live** marker and no waveform, with the artist and song for stations that send them. Tap the
   artist to play what you have of them.
-- Previous and next go to the other stations you follow. Stop, and play again: you hear what is on air then.
+- The player shows only the buttons that do something here. Next and back on your speaker, on the lock screen or by voice go
+  to the other stations you follow.
+- Stop, and play again: you hear what is on air then.
 - A station that drops is opened again by itself. Loud stations are turned down to the level of your music; this is
   measured once, so the first time can be louder.
 - **Details** links to the station's website when it has one.

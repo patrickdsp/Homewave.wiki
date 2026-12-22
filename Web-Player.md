@@ -36,9 +36,9 @@ Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
   without a cover shows its own sound as a moving wave, and the Homewave logo when paused or silent.
 - **Title, artist and album**, with the year, genre, label, your rating and the heart.
 - **Waveform:** tap or drag to move through the song.
-- **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, and the file's
-  format, sample rate, loudness and library. For internet radio and podcasts, a link to their website when they have one.
-- **Queue:** the songs coming up. Tap one to jump to it. What isn't a station already (a mix, an album, an artist, a
+- **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, the library,
+  folder and file the song comes from, and its format, sample rate and loudness. For internet radio and podcasts, a link to their website when they have one.
+- **Queue:** the songs coming up. Tap one to jump to it. The song that plays stays in view. What isn't a station already (a mix, an album, an artist, a
   genre) can be kept with **Save as station**.
 - **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
 - **DJ:** the [Guest DJs](#controls).
