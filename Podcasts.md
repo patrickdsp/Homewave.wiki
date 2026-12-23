@@ -1,25 +1,24 @@
 # Podcasts
 
-Homewave finds, follows and plays podcasts next to your Plex music. No account is needed.
+Homewave plays podcasts next to your Plex music. No account is needed.
 
 ## Find and follow
-Open **Search** and type a name, then press Enter or tap **Find**. Tap **Follow** next to the one you want. You can also
-paste the address of a feed.
+Open **Search**, type a name and press Enter, then tap **Follow**. Or paste the address of a feed.
 
-Names are looked up in Apple's podcast directory, which gets the words you search for, but only when you press Enter or
-tap **Find**. The feeds, pictures and episodes of podcasts you follow come from their own servers.
+Names are looked up in Apple's podcast directory, which gets the words you search for, but only when you press Enter or tap **Find**.
+Feeds, pictures and episodes come from the podcast's own server.
 
 ## Play
-The podcasts you follow show on the Search page and at the bottom of the Stations page. Tap one to see its episodes, and tap one to play it.
+The podcasts you follow show on the Search page and at the bottom of the Stations page. Tap one for its episodes.
 - Every episode keeps its place. Started ones show on Home under **Continue listening**.
-- One heard to the end counts as played. **Mark played** does the same by hand.
-- The next in the list follows by itself: newest first, or from the start for a serial.
-- Two more buttons jump 10 seconds back or ahead while a podcast plays.
+- One heard to the end counts as played, or tap **Mark played**.
+- The next one follows by itself: newest first, or from the start for a serial.
+- Two more buttons jump 10 seconds back or ahead.
 
-Feeds are read every hour. Episodes are played straight from the podcast's server and are not downloaded.
+Feeds are read every hour. Episodes are not downloaded.
 
 ## Mix podcasts with music
-- **In a station:** in the station editor, pick podcasts to play between the songs: one episode after every 3, 5, 10 or
-  20. For podcasts only, turn **Plex** and **Local Folders** off under **Music**. Episodes heard to the end are left out.
-- **In the queue:** **Play next** and **Add to queue** put an episode between the songs that play. Saved as a station,
-  such a queue keeps its order. Homewave keeps it itself, as Plex cannot hold podcasts.
+- **In a station:** pick podcasts in the station editor: one episode after every 3, 5, 10 or 20 songs, without those heard to the end.
+  For podcasts only, turn **Plex** and **Local Folders** off under **Music**.
+- **In the queue:** **Play next** and **Add to queue** put an episode between the songs. Saved as a station, such a queue keeps its
+  order, in Homewave only: Plex cannot hold podcasts.

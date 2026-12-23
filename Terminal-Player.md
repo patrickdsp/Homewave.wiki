@@ -1,7 +1,7 @@
 # Terminal Player
 
-The `homewave` command shows the radio in a terminal, for example over SSH, with the same pages as the web
-player: Home, Stations, Search and Settings, what plays at the bottom, and the player on a page of its own. It works with the keyboard, and with the mouse in terminals that support it.
+The `homewave` command shows the same pages as the web player in a terminal, for example over SSH. It works with the keyboard, and
+with the mouse in terminals that support it.
 
 ```bash
 homewave
@@ -38,16 +38,8 @@ Every key is also listed at the bottom of the screen.
 | mouse wheel, Page Up / Page Down | scroll |
 | X | exit |
 
-Text pasted into the screen by accident is ignored, so a command meant for the shell can't press these keys. The search
-box takes pasted text.
+Pasted text is ignored, except in the search box, so a command meant for the shell can't press these keys.
 
-The internet radio stations and podcasts you follow are on the Search page and at the bottom of the Stations page.
-
-Settings has the same sections as the web player, in the same order. It installs [voice control](Voice-Control), connects
-[another Plex server](Another-Plex-Server) and adds local folders. It also switches **Crossfade between songs**, **Count as played** and **Forget
-resume spots** on or off. Their numbers are set on the web player.
-
-The station groups use the names given on the web player, and the colours follow the web player's dark look:
-blue for what is on, grey for the rest.
+Settings has the same sections as the web player. Numbers, new stations and Plex playlists are set on the web player.
 
 When the radio is off, the terminal player starts the scheduled (or last) station after 10 seconds.

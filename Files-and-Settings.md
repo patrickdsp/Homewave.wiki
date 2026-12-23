@@ -5,7 +5,7 @@ Each user's settings are in `~/Homewave`:
 
 | file | contents |
 |---|---|
-| `config.json` | Plex, libraries, web player, schedule, night mode, playlists, crossfade, Guest DJ, station groups and their names, line out rates and colours |
+| `config.json` | Plex, libraries, web player, password and PIN (as hashes), schedule, night mode, playback, station groups, line out rates and colours |
 | `stations.json` | the stations |
 | `station-opts.json` | each station's libraries, order and resume |
 | `spots.json` | saved spots in albums, for stations that play in order with Resume on |
@@ -36,10 +36,10 @@ The folder also holds generated track lists, years and playback positions, and a
 | `voice/` | spoken answers made before, so they are quick |
 | `line-rates.json` | the rates each line out supports |
 
-`config.json` is safe to edit by hand. Everything in `cache` can be removed with **Clear cache** in **Settings > Maintenance**, which
-keeps what cannot be made again quickly. Counting plays, crossfade and forgetting
-resume spots are set in **Settings > Playback**. Schedule and night mode changes are
-picked up by themselves. Other changes need a restart of the web player:
+**Clear cache** in **Settings > Maintenance** empties `cache`, except for what takes long to make again.
+
+`config.json` is safe to edit by hand. The schedule and night mode are picked up by themselves, other changes need a restart of the
+web player:
 
 ```bash
 systemctl --user restart homewave-gui
@@ -49,7 +49,7 @@ systemctl --user restart homewave-gui
 | location | contents |
 |---|---|
 | `/opt/homewave/` | the program |
-| `/opt/homewave/colours-default.css` | the web player's built-in colours, each one explained. Copied to `colours-user.css` when you pick **User** colours |
+| `/opt/homewave/colours-default.css` | the web player's built-in colours, each one explained |
 | `/usr/lib/systemd/user/homewave-*` | the radio's services |
 | `/etc/pipewire/` | audio settings |
 | `/etc/wireplumber/` | audio and Bluetooth settings |

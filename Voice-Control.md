@@ -1,31 +1,32 @@
 # Voice Control
 
-Hold the microphone, say what you want in English, and let go. Everything is worked out on your own server: what you say goes
-to no one else.
+Hold the microphone, say what you want in English, and let go. Everything is worked out on your own server.
 
 ## Install it
-Voice control is an extra. Open **Settings > Voice control** and press **Install voice control**, or run
-`homewave-setup voice` on the server. It downloads about 200 MB, once: whisper.cpp to understand speech, Piper to speak, and a
-voice. All are free, and no account is needed. It is made for Ubuntu 26.04, Debian 13 and Ubuntu 24.04, on PCs and 64-bit ARM.
-**Remove voice control**, in the same place, takes it all away again.
+Press **Install voice control** in **Settings > Voice control**, or run `homewave-setup voice` on the server. It downloads about
+200 MB, once: whisper.cpp to understand speech, Piper to speak, and a voice, all free. It is made for Ubuntu 26.04, Debian 13 and
+Ubuntu 24.04, on PCs and 64-bit ARM. **Remove voice control** takes it all away again.
 
 ## On the web page
-The microphone is in the play bar on every page, and next to Repeat in the player. Hold it, wait for **Speak now**, speak, and
-let go. The page shows what it heard and what it did.
+The microphone is in the play bar, and next to Repeat in the player. Hold it, wait for **Speak now**, speak, and let go. The page
+shows what it heard and what it did.
 
-The browser gives the microphone only to a page opened with `https`: use `https://<server-address>:7682`. Your browser warns
-about the certificate the first time, because it is the server's own.
+Browsers give the microphone only to a page opened with `https`: use `https://<server-address>:7682`. The browser warns about the
+certificate the first time, because it is the server's own.
+
+### When the same device plays the music
+While the microphone is open, an iPhone, iPad or Android device plays everything as in a phone call: louder and thin. No web page
+can change that. So the music there is silent until the normal sound is back, and the answer waits for it. On a computer, and on a
+speaker, the music only goes down.
 
 ## With the button on a Bluetooth speaker
-Many speakers and headsets have a button that calls Siri or another assistant on a phone. Homewave can use it, with the
-speaker's own microphone, so you need no phone or page.
+Homewave can use the button that calls Siri or another assistant, with the speaker's own microphone, so you need no phone.
 
 1. Turn on **Settings > Voice control > Button on the Bluetooth speaker**. The sound restarts for a moment.
-2. Hold the button as you would for Siri, and speak after the short double tone. Homewave notices when you are done.
+2. Hold the button, and speak after the short double tone. Homewave notices when you are done.
 
-A phone that is connected to the same speaker may take the button for itself. The speaker needs the Bluetooth hands-free
-profile, which speakers for phone calls have. It is off by default, because Homewave then takes that part of the connection
-over from the sound system. Music is not affected.
+A phone connected to the same speaker may take the button for itself. The speaker needs the hands-free profile, which speakers for
+phone calls have. Homewave takes that over from the sound system, so it is off by default. Music is not affected.
 
 ## What you can say
 | to | for example |
@@ -37,16 +38,14 @@ over from the sound system. Music is not affected.
 | the song | "What song is this?", "Add this to my favourites" |
 | the rest | "Shuffle on", "Repeat this song", "Night mode on" |
 
-What it does not understand does nothing. An artist with an unusual name is also looked for by its sound. When a name is a
-command as well, say more: "Play something by Next".
+What it does not understand does nothing. An artist with an unusual name is also looked for by its sound. When a name is a command
+as well, say more: "Play something by Next".
 
 ## Answers
-**Spoken answers** play on the **Speaker**, on **This device** (the one you asked on), or not at all. The music goes down only
-while the microphone listens and while an answer is spoken on the speaker.
+**Spoken answers** play on the **Speaker**, on **This device**, or not at all. The music goes down while the microphone listens and
+while an answer is spoken.
 
-Pick a voice below that. **Natural** voices sound best and take a second or more for an answer; **Fast** ones answer right
-away. The speaker icon plays a sample.
+**Natural** voices sound best and take a second or more, **Fast** ones answer right away. The speaker icon plays a sample.
 
 ## Your privacy
-A recording is kept in the server's memory only, never in a file. It is overwritten as soon as it has been turned into text,
-and after one minute at the latest. What was said is not written to the log.
+A recording is only kept in memory, until it has been turned into text, for a minute at most. What was said is not logged.

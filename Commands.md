@@ -6,21 +6,22 @@ Run these as the user who runs the radio, without `sudo`.
 |---|---|
 | `homewave` | shows the radio in the terminal. See [Terminal Player](Terminal-Player) |
 | `homewave-setup` | runs setup again |
-| `homewave-setup libraries` | picks the Plex music libraries again |
-| `homewave-setup speakers` | sets up Bluetooth speakers |
-| `homewave-setup network` | changes the web player's network and port |
-| `homewave-setup ports` | shows the networks found, and opens the ports for the ones you pick in the firewall (ufw). Other rules are not changed |
-| `homewave-setup folders` | adds or removes [music folders](Folder-Stations) |
-| `homewave-setup schedule` | changes the [schedule](Schedule-and-Night-Mode) |
-| `homewave-setup night` | changes [night mode](Schedule-and-Night-Mode) |
+| `homewave-setup libraries` | the Plex music libraries to use |
+| `homewave-setup speakers` | Bluetooth speakers |
+| `homewave-setup network` | the web player's network and port |
+| `homewave-setup password` | the web player's [password](Web-Player#password) |
+| `homewave-setup ports` | opens the [ports](Installation#3-open-the-ports) in the firewall (ufw) for the networks you pick |
+| `homewave-setup folders` | [local folders](Folder-Stations) |
+| `homewave-setup schedule` | the [schedule](Schedule-and-Night-Mode) |
+| `homewave-setup night` | [night mode](Schedule-and-Night-Mode#night-mode) |
 | `homewave-setup voice` | installs or removes [voice control](Voice-Control) |
 | `homewave-setup servers` | connects or disconnects [another Plex server](Another-Plex-Server) |
-| `homewave-setup signin` | signs in to Plex again (shows the QR code) |
-| `homewave-recache` | reads Plex again and rebuilds every station's track list |
+| `homewave-setup signin` | signs in to Plex again |
+| `homewave-recache` | reads Plex again and rebuilds every station |
 | `homewave-stations` | lists the stations |
-| `homewave-report` | one report of the radio's state and recent logs, to paste when asking for help. Passwords and pairing keys are left out |
-| `homewave-report 60` | the same, covering the last 60 minutes |
-| `homewave-uninstall` | turns off the radio and runs the uninstall |
+| `homewave-report` | a report for asking for help, without passwords and pairing keys |
+| `homewave-report 60` | the same, for the last 60 minutes |
+| `homewave-uninstall` | turns off the radio and uninstalls it |
 
 ## Services
 Restart the radio, keeping its place:

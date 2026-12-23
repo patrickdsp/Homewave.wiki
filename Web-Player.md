@@ -1,54 +1,43 @@
 # Web Player
 
-Open the address setup showed you, for example `http://<server-address>:7682`, in any browser at home. Phones
-work too; see [Phones and the Lock Screen](Phones-and-the-Lock-Screen).
-
-Home, Stations, Search and Settings each have a page. The menu is at the bottom of a phone and at the side on a computer.
-The one at the side also opens all stations, internet radio, podcasts, genres, styles, moods, each of your libraries and
-your [local folders](Folder-Stations).
-Hover over anything to see what it does.
+Open the address setup showed you, for example `http://<server-address>:7682`, in any browser at home, also on a
+[phone](Phones-and-the-Lock-Screen). The menu is at the bottom of a phone and at the side of a computer. At the side, it also opens
+your stations, radio, podcasts, genres, styles, moods, libraries and [local folders](Folder-Stations). Hover over anything to see
+what it does.
 
 ## The play bar
-What plays shows in a bar at the bottom of every page.
-- **Tap the ^, the artwork or the title** to open the [player](#the-player).
-- **On a computer or tablet:** shuffle, previous, play or pause, next, repeat, the Guest DJ, night mode, the song's waveform,
-  your rating, the [speaker button](#the-speaker-button) and the volume. A narrower window shows fewer of them. Click or
-  drag the waveform to move through the song. The **⋯** menu has details, queue, lyrics and more.
-- **Microphone:** hold it and say what you want, once [voice control](Voice-Control) is installed.
-- With the player open, the bar stays on a computer or tablet, and its arrow closes the player.
+It is at the bottom of every page.
+- **The ^, the artwork or the title** opens the [player](#the-player).
+- **On a computer or tablet:** shuffle, previous, play or pause, next, repeat, Guest DJ, night mode, the waveform (click or drag
+  it), your rating, the [speaker button](#the-speaker-button) and the volume. A narrower window shows fewer. **⋯** has details,
+  queue, lyrics and more.
 - **On a phone:** the speaker button, play or pause, and next. The blue line shows where the song is.
+- **Microphone:** hold it and speak, once [voice control](Voice-Control) is installed.
 
 ## Home
-- **Recent stations:** the last ones you used, up to 12, the one playing first. Each has its own [picture](Stations-and-Playlists#pictures).
-- **Continue listening:** stations with Resume on, and podcast episodes you started. The × takes one off the list and
-  keeps its place.
+- **Recent stations:** the last 12, the one playing first.
+- **Continue listening:** stations with Resume on, and podcast episodes you started. The × takes one off the list and keeps its
+  place.
 - **Mixes for you:** mixes around artists you play.
 - **More like …:** albums that sound like one you played.
 - **New to you:** albums you have never played.
-- **History:** the last songs, podcast episodes and internet radio stations. A song you tap plays next; an episode or
-  a radio station starts right away.
+- **History:** the last songs, episodes and radio stations. A song you tap plays next; an episode or a station starts right away.
 
 Swipe the rows, or drag them with a mouse.
 
 ## The player
-Tap the ^ in the play bar to open it. Tap anywhere on its top to close it.
-- **Artwork:** tap it to see it large. Tap again to close. The page's background takes its colours from it. A song
-  without a cover shows its own sound as a moving wave, and the Homewave logo when paused or silent.
+- **Artwork:** tap it for a larger one. A song without a cover shows its sound as a moving wave.
 - **Title, artist and album**, with the year, genre, label, your rating and the heart.
 - **Waveform:** tap or drag to move through the song.
-- **Details:** styles and moods (tap one to start a radio of it), critic rating, track number, comment, the library,
-  folder and file the song comes from, and its format, sample rate and loudness. For internet radio and podcasts, a link to their website when they have one.
-- **Queue:** the songs coming up. Tap one to jump to it. The song that plays stays in view. What isn't a station already (a mix, an album, an artist, a
-  genre) can be kept with **Save as station**.
-- **Lyrics:** shows the lyrics. When they have timing, the line being sung is highlighted.
-- **DJ:** the [Guest DJs](#controls).
-- **Similar songs** and **Similar albums:** see [Controls](#controls).
+- **Details:** styles and moods (tap one to play it), critic rating, track number, comment, the library, folder and file, and the
+  format, sample rate and loudness. For radio and podcasts, a link to their website.
+- **Queue:** the songs coming up. Tap one to jump to it. **Save as station** keeps a mix, an album or whatever else plays.
+- **Lyrics:** when they have timing, the line being sung is highlighted.
+- **DJ**, **Similar songs** and **Similar albums:** see [Controls](#controls).
 - **Speaker:** opens the [speaker panel](#the-speaker-button).
 
-Below the buttons are the previous song and the next one. Tap one to go there. While internet radio plays, the
-stations you follow are there instead.
-
-A song that can't be played is skipped, and the page says which one and why.
+Below are the previous and the next song; tap one to go there. While internet radio plays, the stations you follow are there
+instead. A song that can't be played is skipped, and the page says why. A tap at the top closes the player.
 
 ## Controls
 | button | tap | hold |
@@ -61,133 +50,119 @@ A song that can't be played is skipped, and the page says which one and why.
 | Scrub forward (podcasts) | 10 seconds forward | fast forward |
 | Repeat | repeat this song | |
 
-- **Volume:** in the speaker panel: the slider, or minus and plus.
-- **Stars:** your rating, 0 to 5 with half stars, saved in Plex. **Details** shows the critic rating when Plex has one.
-- **Heart:** 5 stars in one tap. Tap it again to put back the rating the song had before.
+- **Stars:** your rating, with half stars, saved in Plex.
+- **Heart:** 5 stars in one tap. Tap it again to put back the rating from before.
 - **Similar albums:** a new radio from albums like this one.
-- **Similar songs:** a new radio of up to 300 songs that sound like this one, shuffled.
-- **Guest DJ:** picks songs to play between the station's songs, like Plexamp's DJs. Pick one from the list,
-  or Off. The songs it adds are marked **DJ** in the queue.
+- **Similar songs:** up to 300 songs that sound like this one, shuffled.
+- **Guest DJ:** adds songs between the station's own, like Plexamp's DJs. They are marked **DJ** in the queue.
 
   | DJ | after a song, adds |
   |---|---|
-  | Stretch | about three songs that lead from it to the next song in the playlist (a short Sonic Adventure) |
-  | Freeze | two songs that sound close to it, and keeps going from its own picks, holding the mood |
+  | Stretch | about three songs that lead from it to the next one |
+  | Freeze | two songs that sound close to it, then goes on from its own picks |
   | Gemini | the song that sounds closest to it |
   | Contempo | a song from the same years (give or take two), by another artist |
-  | Groupie | another song by the same artist, and keeps going from its own picks |
+  | Groupie | another song by the same artist, then goes on from its own picks |
   | Twofer | one more song by the same artist |
 
-  Stretch, Freeze and Gemini, Similar songs, Similar albums and the Sonic Adventure use Plex's sonic analysis,
-  which needs Plex Pass. See [Plex Pass](Home#plex-pass).
+Stretch, Freeze, Gemini, Similar songs, Similar albums and the Sonic Adventure need [Plex Pass](Home#plex-pass).
 
-Grey means off, blue means on.
+Grey is off, blue is on.
 
 ## The speaker button
-It is in the player and in the play bar, so on every page. On a computer or tablet the one in the bar shows the speaker in
-use and the volume; on a phone it is an icon. It opens one panel:
-- **Volume:** the slider, or minus and plus.
-- **Your speakers:** tap one to play there. The order is set by dragging in **Settings > Speakers**. A group of AirPlay 2
-  speakers is one row.
+It is in the player and in the play bar, and opens one panel:
+- **Volume**
+- **Your speakers:** tap one to play there. Their order is set in **Settings > Speakers**. A group of AirPlay 2 speakers is one row.
 - **This browser:** plays the radio in the browser you are using. Pick a speaker to send it back.
-- **Night mode:** turns [night mode](Schedule-and-Night-Mode) on or off now.
-- **Radio:** turns the radio on or off. Its icon is red when it is off.
+- **[Night mode](Schedule-and-Night-Mode#night-mode)** and **Crossfade**, on or off.
+- **Radio**, on or off. Its icon is red when it is off.
 
 ## Settings
-Each section shows on its right how it is set. At the top is the speaker in use (a red broken chain when it is not connected), the Bluetooth codec and signal, the player's CPU use and the data rate.
+Each section shows how it is set. At the top are the speaker in use (a red broken chain when it is not connected), its codec and
+signal, the player's CPU use and the data rate. On and Off save at once, a number when you press Enter or leave the box.
 
-- **Audio Sources:** internet radio, local folders, Plex and podcasts, what each can do, and the Plex account in use.
-  - **Connect another Plex server:** see [Another Plex Server](Another-Plex-Server).
-  - **Libraries**, next to Plex: which of its music libraries Homewave uses. Only libraries marked as music in Plex are
-    listed. [Another Plex server](Another-Plex-Server) has the same button.
+- **Audio Sources:** what Homewave plays from, and the Plex account in use.
+  - **Libraries**, next to a Plex server: the music libraries to use.
   - **Folders**, next to Local Folders: add or remove [local folders](Folder-Stations).
-  - **Plex playlists as stations:** turn a Plex playlist into a station. See [Stations and Playlists](Stations-and-Playlists).
-- **Speakers:** add, pair, rename, order, group, disconnect and remove speakers, and whether network speakers
-  play through AirPlay or AES67. See [Speakers](Speakers) and [AES67](AES67).
+  - **Connect another Plex server:** see [Another Plex Server](Another-Plex-Server).
+  - **Plex playlists as stations:** see [Stations and Playlists](Stations-and-Playlists#plex-playlists).
+- **Speakers:** add, pair, rename, order, group, disconnect and remove [speakers](Speakers), and choose AirPlay or [AES67](AES67).
 - **Playback:**
-  - **Crossfade between songs:** on or off, and how many seconds (up to 12). Two players take turns, so one
-    song flows into the next. Audiobooks and spoken shows stay out. The speaker
-    pop-up has the same switch.
-  - **Forget resume spots after:** on or off, and how many days a saved spot in an album is kept (60 by
-    default). When off, spots are kept until the album ends.
-  - **Count as played after:** on or off, and how much of a song plays before it counts in Plex (5% by
-    default). Plex's play history and Plexamp's Recently Played don't show these plays.
-- **Schedule and night:**
-  - Change stations or switch off at set times. See [Schedule and Night Mode](Schedule-and-Night-Mode).
-  - **Night mode bass cut** and **Night mode from:** how much bass is lowered, and the times. See
-    [Schedule and Night Mode](Schedule-and-Night-Mode).
-- **Voice control:** install it, where answers are spoken, the button on a Bluetooth speaker, and the voice. See
+  - **Crossfade between songs:** on or off, up to 12 seconds. Audiobooks and spoken shows stay out.
+  - **Forget resume spots after:** how many days a spot in an album is kept (60). Off keeps it until the album ends.
+  - **Count as played after:** how much of a song has to play to count in Plex (5%). Plex's play history and Plexamp's Recently
+    Played don't show these plays.
+- **Sound:** [night mode](Schedule-and-Night-Mode#night-mode): how much bass it cuts, and when.
+- **Schedules:** [stations at set times](Schedule-and-Night-Mode#schedule).
+- **Voice control:** install it, pick a voice, where answers play, and the button on a Bluetooth speaker. See
   [Voice Control](Voice-Control).
-- **Appearance:**
-  - **Look:** Light, Dark or Auto, on this device. Auto follows the device's own setting.
-  - **Colours:** Default or User. See [Colours](#colours).
+- **Appearance:** Light, Dark or Auto on this device, and your own [colours](#colours).
 - **Connections:**
-  - **Home Assistant:** on or off: Homewave announces itself on the network so Home Assistant finds it. See
-    [Home Assistant](Home-Assistant).
-  - **Check ports:** shows whether the server's firewall lets in every port Homewave uses. **Details** shows the
-    list.
-- **Security:** the [PIN lock](#pin-lock) and what it locks.
+  - **Home Assistant:** On lets [Home Assistant](Home-Assistant) find Homewave.
+  - **Check ports:** whether the server's firewall lets in every port Homewave uses.
+- **Security:** a [password](#password) for the page, and the [PIN lock](#pin-lock).
 - **Maintenance:**
-  - **Restart radio:** stops and starts the radio, keeping your place.
-  - **Restart web page:** restarts the web player.
-  - **Rebuild caches:** reads genres, styles and years again and rebuilds every station's track list. It also runs by
-    itself every day at 05:00.
-  - **Clear cache:** removes track lists, podcast pictures, spoken answers and temporary files. They are made again when they are
-    needed. Your stations, pictures, places and settings stay.
-  - **Settings backup:** **Back up** downloads a file with your stations, groups, schedule, playback, speakers,
-    podcasts, internet radio and colours. **Restore** shows what is in a file before it changes anything, and **Undo** takes the last
-    restore back. Passwords and the Plex sign-in are never in the file, nor are podcast addresses that hold a personal
-    key.
-- The version at the bottom links to the website.
-
-Off and On save at once; a number saves when you press Enter or leave the box.
+  - **Restart radio** (it keeps your place) and **Restart web page**.
+  - **Rebuild caches:** reads Plex again and rebuilds every station. It also runs daily at 05:00.
+  - **Clear cache:** removes track lists, podcast pictures, spoken answers and temporary files. They are made again when needed.
+  - **Settings backup:** **Back up** downloads a file with your stations, groups, schedule, playback, speakers, podcasts, internet
+    radio and colours. **Restore** shows what is in a file first, and **Undo** takes it back. Passwords, the Plex sign-in and
+    podcast addresses that hold a personal key are left out.
 
 ## Search and browse
-- **Search:** type at least two letters. **All** finds artists, albums, songs, podcasts and radio stations at once, or
-  pick one of them. Results are grouped by library. Tap a result to play it. The × clears the box.
-- **Internet radio and Podcasts:** the ones you follow show here while nothing is searched. Press Enter or tap **Find** to
-  look for new ones. See [Internet radio](Internet-Radio) and [Podcasts](Podcasts).
-- **Mix builder:** tap **+ Mix** next to artists and albums, then **Play mix**: only these, or with similar
-  artists. **Clear** starts over.
-- **Sonic Adventure:** tap **+ Adventure** next to two songs, a start and an end, then **Play adventure**: a path
-  of songs that move from one to the other. Change the start or end and play again.
-- **Genres, Styles, Moods:** every one in your libraries. Tap one to play it.
-- **Libraries:** one button per library, with its own search. Open a letter, then an artist, then an album to see
-  its songs. Tap **Play album** or any song. The play button next to an artist plays everything by them.
-
-- **Folders:** your [local folders](Folder-Stations), opened level by level.
-
-Only one of these is open at a time.
+- **Search:** at least two letters, in **All** or in one kind. Tap a result to play it.
+- **Internet radio and Podcasts:** the ones you follow show while nothing is searched. Press Enter or tap **Find** to look for new
+  ones. See [Internet radio](Internet-Radio) and [Podcasts](Podcasts).
+- **Mix builder:** tap **+ Mix** next to artists and albums, then **Play mix**: only these, or with similar artists.
+- **Sonic Adventure:** tap **+ Adventure** next to two songs, then **Play adventure**: a path of songs from one to the other.
+- **Genres, Styles, Moods:** tap one to play it.
+- **Libraries:** each with its own search. Open a letter, an artist, then an album. Play the album, a song, or everything by the
+  artist.
+- **Folders:** your [local folders](Folder-Stations), level by level.
 
 ## Stations
-Stations are sorted into groups. Click a group's name to rename or remove it, and tap its arrow to fold it away (kept on
-each device). **+ New group** adds one.
+Stations are in groups. Click a group's name to rename or remove it. Its arrow folds it away, on this device. **+ New group** adds
+one.
 
-Tap a station to play it. Its **⋯** menu can play, edit or duplicate it. Editing covers its name, what it includes, its libraries, order and
-resume, and its **Group**. See [Stations and Playlists](Stations-and-Playlists).
-
-Below the groups are the internet radio stations and podcasts you follow. Stop following one in its **⋯** menu.
-Their arrows fold them away, as with the groups.
+Tap a station to play it. **⋯** plays, edits or duplicates it: see [Stations and Playlists](Stations-and-Playlists). Below the
+groups are the radio stations and podcasts you follow; **⋯** stops following one.
 
 ## Colours
-Every colour on the page can be changed. In **Settings > Appearance**, pick **User** under Colours: Homewave copies its
-colour file to `~/Homewave/colours-user.css`. Edit that copy and reload the page. Each colour is explained
-inside the file. Updates never change your copy; pick **Default** to go back.
+Pick **User** in **Settings > Appearance**: Homewave copies its colour file to `~/Homewave/colours-user.css`. Edit it, every colour
+is explained inside, and reload the page. Updates never change it, and **Default** goes back.
+
+## Password
+Off by default. With a password, nobody can open the web player without it. Set, change or remove it in **Settings > Security**, or
+during setup. It has at least 8 characters.
+
+- A browser asks once and stays signed in for a year, until you press **Sign out** there or the password changes.
+- After five wrong tries there is a wait, longer each time.
+- The password opens the page, the [PIN](#pin-lock) decides what can be done there. Use one, both or none. With a PIN set, changing
+  the password takes the PIN too.
+- The terminal needs none, and speakers play on without it.
+- [Home Assistant](Home-Assistant#password) needs it.
+- Open the page with `https`, so that nobody on the network can read the password.
+
+**Forgot it?** Run `homewave-setup password` on the server. Homewave stores only a hash of it, and a settings backup leaves it out.
+
+Programs send it with any user name:
+
+```bash
+curl -k -u homewave:<password> https://<server-address>:7682/api/state
+```
 
 ## PIN lock
-Off by default. Turn it on in **Settings > Security** and pick four digits. In the same place you choose, for each of these,
-whether it is **Locked** or stays **Open**:
+Off by default. Turn it on in **Settings > Security** with four digits, and choose what is **Locked** and what stays **Open**:
 - in the player: volume, night mode, radio on and off, choosing a speaker, favourites and ratings, changing stations
-- each part of Settings
+- each section of Settings
 
-At first the volume, night mode and radio on and off are open, and the rest is locked. Playing, skipping and search are
-always open, and Security itself is always locked. Tap something locked and it asks for the PIN.
+At first, volume, night mode and radio on and off are open. Playing, skipping and search always are, and Security is always locked.
 
-- A browser stays unlocked until you close it, press **Lock now**, or leave it unused for 12 hours. Restarting the web
-  page locks them all.
+- A browser stays unlocked until you close it, press **Lock now**, or leave it unused for 12 hours. Restarting the web page locks
+  them all.
 - After five wrong tries there is a wait, longer each time.
-- The terminal version needs no PIN: who can log in to the server could take it away anyway.
-- Home Assistant needs the PIN for what is locked: see [Home Assistant](Home-Assistant#pin-lock).
+- The terminal needs no PIN.
+- [Home Assistant](Home-Assistant#pin-lock) needs it for what is locked.
 
-**Forgot it?** Log in to the server, open Homewave there and set a new PIN or turn it off under **Settings**. Or take the `"pin"`
-line out of `~/Homewave/config.json`. The PIN itself is not stored, only a hash of it, and it is not in a settings backup.
+**Forgot it?** Set a new one or turn it off in the terminal, under **Settings**. Or take the `"pin"` line out of
+`~/Homewave/config.json`. Homewave stores only a hash of it, and a settings backup leaves it out.
