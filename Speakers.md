@@ -20,6 +20,7 @@ Homewave plays to one speaker at a time, or to one group of AirPlay 2 speakers i
 Devices already paired with the server show under **Paired with the server, not in the radio**, with **Add**.
 
 - The radio starts when a speaker turns on, pauses when it turns off, and carries on with the same song when it's back.
+- If the radio is off and the speaker drops out for up to 3 minutes, the radio stays off.
 - Speakers stay connected after you switch away, so switching back is instant.
 - Each speaker uses its best codec, and a lighter one while the signal is weak. `homewave-report` shows the signal strength.
 
