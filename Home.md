@@ -1,27 +1,27 @@
 # Homewave
 
 Homewave turns your Plex server into a radio for the whole house. Turn on a Bluetooth or AirPlay speaker and the
-music starts: stations built from your own genres, styles and decades, with no app to open. Anyone at home can
+music starts: stations built from your own genres and styles, with no app to open. Anyone at home can
 change the station from a phone or computer.
 
 This wiki is the manual. For a quick overview, see the [README](https://github.com/patrickdsp/Homewave#readme) and
 the [website](https://patrickdsp.github.io/Homewave/).
 
 ## Getting started
-1. [Installation](Installation): install the package, run setup and open the ports.
+1. [Installation](Installation): one line installs it and starts the setup.
 2. [Speakers](Speakers): add your Bluetooth and AirPlay speakers.
 3. [Web Player](Web-Player): open the player in a browser and pick a station.
 
 ## The manual
 - [Installation](Installation): install, set up, update and uninstall
 - [Web Player](Web-Player): every button and section of the player
-- [Stations and Playlists](Stations-and-Playlists): stations, what they mix, decades, Plex playlists, libraries and resume
+- [Stations and Playlists](Stations-and-Playlists): stations, what they mix, years, Plex playlists, libraries and resume
 - [Voice Control](Voice-Control): say what you want to hear, also with the button on a Bluetooth speaker
 - [Podcasts](Podcasts): find, follow and play podcasts, and mix them with your music
 - [Local Folders](Folder-Stations): music on the server that is not in Plex
 - [Another Plex Server](Another-Plex-Server): play from a Plex server somewhere else
 - [Internet radio](Internet-Radio): live stations from all over the world
-- [Speakers](Speakers): Bluetooth and AirPlay 2 speakers, and the server's line out
+- [Speakers](Speakers): Bluetooth, AirPlay 2 and Google Cast speakers, and the server's line out
 - [AES67](AES67): a stream for AES67 and RAVENNA gear
 - [Phones and the Lock Screen](Phones-and-the-Lock-Screen): listening on a phone, lock screen controls
 - [Schedule and Night Mode](Schedule-and-Night-Mode): stations at set times, bass cut at night
@@ -36,7 +36,7 @@ Homewave works with a free Plex account. Plex Pass adds Plex's sonic analysis, w
 
 | without Plex Pass | with Plex Pass, also |
 |---|---|
-| stations from genres, styles, moods, decades and ratings | Similar songs and Similar albums |
+| stations from genres, styles, moods, years and ratings | Similar songs and Similar albums |
 | your Plex playlists, the schedule and night mode | Sonic Adventure |
 | every speaker, crossfade and the line out rates | Guest DJs Stretch, Freeze and Gemini |
 | search, browse, star ratings and the mix builder | sound-based picks for **With similar artists** |

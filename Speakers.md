@@ -64,6 +64,19 @@ AirPlay 2 speakers in a group play in sync, as one speaker.
 A speaker in a group has no button of its own: the group's button plays them all. A group gets a button once it
 has a speaker, and an empty group is kept until you remove it with **×**. Bluetooth speakers can't be grouped.
 
+## Google Cast speakers
+New in 2.6, and only tested with a simulated speaker so far. If something does not work on yours, please
+[say so](https://github.com/patrickdsp/Homewave/issues).
+
+Chromecast, Nest and other speakers with Google Cast built in show by themselves, listed as "Google Cast". Tap **Add** next to
+it. If a firewall is on, open port 7683 for it: `homewave-setup ports` does that once a Cast speaker is added.
+
+- Songs are sent lossless, as 24-bit FLAC at 44.1 kHz.
+- The volume is the same in Homewave and on the speaker.
+- Pausing is immediate. A Cast speaker keeps a few seconds of sound ready, so other changes are heard after that.
+- When something else is cast to the speaker, or you stop it there, the radio pauses.
+- A Cast speaker can't be in a group of AirPlay 2 speakers. A group made in the Google Home app shows as a speaker of its own.
+
 ## Line out
 The server's own audio outputs (line out, headphones, HDMI with a screen connected, a USB interface) show under
 **Audio outputs on this server**. Tap **Add**. They need no connecting and play each song at its own rate.
