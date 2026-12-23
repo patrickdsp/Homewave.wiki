@@ -62,14 +62,13 @@ Setup does what the web player needs, and asks what it has to know for that:
   says so at the end.
 
 The rest is **set up now or skip**, and can be done later in the web player:
-- **Stations:** one for each kind of music in your libraries. Skip it to make only your own.
 - **Bluetooth speakers:** only asked when the server has a Bluetooth adapter.
 - **[Voice control](Voice-Control)**
 
 Press Enter to accept the suggested answer in brackets. At the end, setup checks that the web player answers and shows its
-address.
+address. Homewave starts without stations: you [make your own](Stations-and-Playlists#making-or-editing-a-station) there.
 
-To run one part of setup again: `homewave-setup libraries`, `stations`, `speakers`, `network` or `ports`.
+To run one part of setup again: `homewave-setup libraries`, `speakers`, `network` or `ports`.
 
 ## 3. Open the ports
 Incoming ports on the server:

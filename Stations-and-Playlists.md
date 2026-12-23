@@ -1,8 +1,7 @@
 # Stations and Playlists
 
 ## Stations
-Setup can make a station for each kind of music in your libraries, from its genres and styles. If you skipped that,
-**Make them for me** on the Stations page does it later. Tap a station to play it. The
+The stations are yours: Homewave starts without any, and makes or changes none by itself. Tap a station to play it. The
 [internet radio stations](Internet-Radio) and [podcasts](Podcasts) you follow are at the bottom of the page.
 
 ### Making or editing a station
@@ -32,10 +31,10 @@ and less than 5.
 - **Duplicate** makes a copy with the same rules under a new name.
 - **Save**, **Cancel** or **Delete**.
 
-Homewave no longer makes **All Music**, **Favourites** and a station for each decade itself. A new station with every library and no
-genre does what All Music did, and one with the rating rule **Track rating is 5 stars** does what Favourites
-did. For a decade, see [Years](#years). Ones you already have are kept, and can be edited, moved or deleted like any other
-station.
+A station with every library and no genre plays all your music. One with the rating rule **Track rating is 5 stars** plays
+your favourites. For a decade, see [Years](#years).
+
+Stations that a Homewave before 2.6 made stay as they are, and can be edited, moved or deleted like any other.
 
 ### Groups
 The stations are shown in groups, named **Playlists** and **Stations** to start with; a Homewave from before 2.6 also has
@@ -47,7 +46,7 @@ move to the Stations group, which always stays. Each group folds away with its a
 Stations in different groups can have the same name. Where no groups are shown, such as the schedule and Home
 Assistant, the group is added to the name.
 
-Your changes stay when stations are updated from Plex.
+New music in Plex that fits a station is in it after the next rebuild, every day at 05:00.
 
 ### Years
 A station with only a year rule plays everything from those years: **Year is between 1970 and 1979** is the seventies. Year

@@ -1,7 +1,7 @@
 # Homewave
 
 Homewave turns your Plex server into a radio for the whole house. Turn on a Bluetooth or AirPlay speaker and the
-music starts: stations built from your own genres and styles, with no app to open. Anyone at home can
+music starts: stations you make from your own genres and styles, with no app to open. Anyone at home can
 change the station from a phone or computer.
 
 This wiki is the manual. For a quick overview, see the [README](https://github.com/patrickdsp/Homewave#readme) and
